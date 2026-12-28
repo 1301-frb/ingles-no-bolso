@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Inglês no bolso</title>
+<meta name="description" content="App para aprender inglês em português: frases, vocabulário, histórias, gramática, situações, sons difíceis, mapas com fotos e revisão diária. Com áudio normal e lento, funciona sem internet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c45c9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/192.png">
+<link rel="apple-touch-icon" href="icones/192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1220);--ink:light-dark(#101a33,#eaf0ff);--mute:light-dark(#51607f,#a6b4d3);--line:light-dark(#d5deef,#263555);--soft:light-dark(#eef3fd,#15203a);--cor:light-dark(#1c45c9,#2f5be0);--cor2:#15349b;--link:light-dark(#1c45c9,#9db8ff);--sun:#c6f04d;--noite:#101a33}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:176px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:10px;min-height:44px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header{background:var(--cor);color:#fff;overflow:hidden}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 40px;align-items:center;padding-block:28px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
+header p{margin:0;max-width:46ch}
+#app{margin-top:16px}#app[hidden],#instalar[hidden]{display:none}
+#instalar{background:var(--sun);color:var(--noite);font-weight:650;padding:0 18px}
+#app p:not(:empty){margin-top:10px}
+header .oi{font-size:clamp(64px,17vw,150px);line-height:1;font-weight:700;color:var(--sun);letter-spacing:-.04em}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+#q{width:100%;height:46px;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:var(--soft);font-size:16px}
+#temas{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding:3px;scrollbar-width:none}
+#temas button{flex:none;padding:0 14px;background:var(--soft)}
+#temas [aria-pressed=true]{background:var(--cor);color:#fff}
+section{padding-top:32px}
+h2{font-size:26px;line-height:1.15;margin:0}
+.top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.top span{color:var(--mute)}
+.top button{background:none;border:2px solid var(--line);padding:0 14px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:0 40px}
+li{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-content:start}
+.pt{font-weight:650;font-size:18px;line-height:1.3}
+.en{color:var(--mute)}
+.ing{background:none;padding:0;min-height:44px;text-align:left;font-size:24px;font-weight:700;line-height:1.25;border-radius:4px}
+.ipa{color:var(--link);font-size:18px;font-weight:550}
+.nota{grid-column:1/-1;font-size:14px;color:var(--mute)}
+.ac{display:grid;gap:8px;align-content:start;width:104px}
+.ac button{display:flex;align-items:center;justify-content:center;gap:7px;padding:0 8px}
+.ac .n{background:var(--cor);color:#fff}.ac .l{background:var(--soft);box-shadow:inset 0 0 0 2px var(--line)}
+.ac .toca{background:var(--sun);color:var(--noite)}
+.ac svg{width:15px;height:15px;fill:currentColor;flex:none}
+.ac label{display:flex;gap:7px;align-items:center;justify-content:center;min-height:32px;font-size:14px;color:var(--mute);cursor:pointer}
+.ac input{width:18px;height:18px;accent-color:var(--cor)}
+header #modos{display:flex;gap:6px;padding-block:0}
+#modos button{border-radius:12px 12px 0 0;min-height:50px;padding:0 20px;font-weight:650;font-size:17px;background:var(--cor2);color:#fff}
+#modos [aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.forma{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}
+.forma button{text-align:left;color:var(--ink);background:var(--soft);border-radius:8px;padding:5px 10px 6px;font-size:14px;line-height:1.35}
+.forma .toca,.forma .toca *{background:var(--sun);color:var(--noite)}
+.ipa{background:none;padding:0;min-height:32px;text-align:left}
+.som{font-size:16px;color:var(--ink);font-style:italic}.forma .som{display:block;font-size:14px;color:var(--mute)}
+#ritmo{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:14px;color:var(--mute)}
+#ritmo span{flex:1}
+#ritmo button{min-height:40px;padding:0 16px;background:var(--soft);color:var(--ink);font-size:15px}
+#ritmo [aria-pressed=true]{background:var(--cor);color:#fff}
+.forma b{font-size:16px;font-weight:600;color:var(--link)}.forma small{display:block;font-size:13px;color:var(--mute);border-top:1px solid var(--line);margin-top:4px;padding-top:3px}.forma em{font-style:normal;font-weight:600;color:var(--link)}
+.forma i{font-style:normal;font-size:13px;margin-left:6px;color:var(--mute)}
+#nova{position:fixed;z-index:3;left:16px;right:16px;bottom:16px;max-width:420px;margin:auto;min-height:52px;background:var(--sun);color:var(--noite);font-weight:650;box-shadow:0 4px 18px #0006}#nova[hidden]{display:none}
+#versao{grid-column:1/-1;font-size:14px}
+#versao summary{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--cor2);cursor:pointer;list-style:none;font-weight:600}
+#versao summary::-webkit-details-marker{display:none}
+#versao h3{margin:14px 0 2px;font-size:15px;color:var(--sun)}#versao ul{display:block;list-style:disc;padding-left:20px}#versao li{display:list-item;border:0;padding:1px 0}
+.top h2 span{color:var(--link)}
+@media(max-width:600px){#temas::before,#temas::after{content:"";flex:none;width:calc(50% - 44px)}}
+.sub{color:var(--mute);margin:0 0 16px;max-width:62ch}
+.chave{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}.chave input{width:20px;height:20px;accent-color:var(--cor)}
+.cenas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.cenas button{text-align:left;background:var(--soft);padding:14px 16px;display:grid;gap:2px;align-content:start}
+.cenas b{font-size:19px}.cenas span{color:var(--mute);font-size:15px}.cenas i{font-style:normal;font-size:14px;font-weight:600;color:var(--link)}
+.papo{max-width:680px;margin:auto}
+.fala{display:grid;gap:2px;width:fit-content;max-width:88%;margin-top:14px;padding:12px 14px;border-radius:4px 16px 16px;background:var(--soft)}
+.fala.eu{margin-left:auto;border-radius:16px 4px 16px 16px;background:var(--cor);color:#fff}
+.fala.eu .ipa,.fala.eu .som,.fala.eu .en{color:#fff}
+.quem{font-size:13px;font-weight:600;color:var(--mute)}.eu .quem{color:#fff}
+.fala .ing{font-size:21px;min-height:36px}
+.ouve{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.ouve button,.resp .ouvir{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 14px;background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.ouve svg,.resp svg{width:15px;height:15px;fill:currentColor;flex:none}
+.ouve .toca,.resp .toca{background:var(--sun);color:var(--noite)}
+.fala details,.volta details{margin-top:4px}.cred summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-size:14px;color:var(--link);font-weight:600}
+[open]>summary::after{content:"−"!important}.volta summary{justify-content:center}
+#versao summary::after{content:none!important}
+.fala .forma button{background:var(--bg)}
+.papo h3{font-size:18px;margin:26px 0 8px}
+.resp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px}
+.resp>button:first-child{text-align:left;padding:10px 14px;background:none;box-shadow:inset 0 0 0 2px var(--cor);display:grid;gap:1px}
+.resp>button:first-child:disabled{box-shadow:inset 0 0 0 2px var(--line);opacity:.6;cursor:default}
+.resp .z{font-weight:650;font-size:19px;line-height:1.3}.resp .p{color:var(--link);font-weight:550}
+.resp .porque{grid-column:1/-1;margin:0;padding:8px 14px;background:var(--sun);color:var(--noite);border-radius:10px;font-size:15px}
+.acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.acoes button{padding:0 18px;background:var(--soft);font-weight:600}.acoes .forte{background:var(--cor);color:#fff}
+.mapa{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(76px,22vw,220px) minmax(0,1fr);max-width:900px;margin:8px auto 0;align-items:center}
+.mapa>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--cor);stroke-width:3;stroke-linecap:round;pointer-events:none}
+.lado{display:grid;gap:18px}
+.meio{position:relative;justify-self:center;width:clamp(72px,20vw,150px);aspect-ratio:1;border-radius:50%;background:var(--cor);color:#fff;display:grid;place-content:center;text-align:center;padding:0;line-height:1.1}
+.meio b{font-size:clamp(13px,3.7vw,30px);font-weight:700}.meio span{font-size:clamp(12px,3.3vw,18px)}
+.meio.toca,.no.toca{outline:4px solid var(--sun)}
+.no{position:relative;padding:0 0 8px;background:var(--soft);border-radius:12px;overflow:hidden;text-align:center;display:block;width:100%;line-height:1.3}
+.no img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.no b{display:block;font-size:clamp(16px,4.6vw,23px);font-weight:700;padding:0 4px;overflow-wrap:anywhere;margin-top:5px}.no b em{font-style:normal;color:var(--link)}
+.no .p{display:block;color:var(--link);font-weight:550;font-size:15px}.no .som{display:block;font-size:14px}.no .t{display:block;font-weight:650;font-size:15px;margin-top:2px}
+.no small{display:block;color:var(--mute);font-size:13px;padding:2px 6px 0}
+.no.oculto>*:not(img):not(.que){display:none}.no .que{display:none}.no.oculto .que{display:block;padding-top:8px;font-size:14px;color:var(--mute)}
+.cred{margin-top:24px;font-size:13px;color:var(--mute)}.cred p{margin:2px 0;overflow-wrap:anywhere}.cred a,footer a{color:inherit}
+.volta{max-width:560px;margin:auto;text-align:center}
+.volta img{display:block;width:100%;max-width:360px;margin:0 auto 14px;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.volta .alvo{font-size:26px;font-weight:700;line-height:1.25;margin:0}
+.volta .ing{font-size:29px;text-align:center}.volta .ipa{text-align:center;font-size:20px}
+.volta .ipa,.volta .som{display:block}
+.volta .ouve,.volta .acoes,.volta .forma{justify-content:center}
+.volta .acoes button{min-height:54px;flex:1 1 130px}
+.barra{height:8px;border-radius:4px;background:var(--soft);margin:0 0 20px;overflow:hidden}.barra i{display:block;height:100%;background:var(--cor)}
+.abre summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:14px;color:var(--link);font-weight:600}
+.abre summary::after{content:"+";margin-left:8px;font-size:18px}
+li>.abre{grid-column:1/-1}
+.ing mark{background:var(--sun);color:var(--noite);border-radius:5px;padding:0 3px}
+.tempos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+#contar{flex:1;display:flex;gap:6px}#contar [data-faz=conta]{background:var(--sun);color:var(--noite)}
+.tempos button{background:var(--soft);font-weight:600;padding:0 4px}.tempos [aria-pressed=true]{background:var(--cor);color:#fff}
+.conto{max-width:760px;margin:auto}.conto .ipa,.conto .som{display:block}.conto ul{display:block;margin-top:16px}
+li.agora{box-shadow:-10px 0 0 var(--bg),-14px 0 0 var(--cor)}
+.verbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:10px;align-items:start;margin-bottom:24px}
+.verbos details{background:var(--soft);border-radius:12px;padding:0 14px}
+.verbos summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;min-height:64px;cursor:pointer;list-style:none}
+.verbos summary::-webkit-details-marker{display:none}.verbos summary::after{content:"+";font-size:24px;color:var(--link)}
+.verbos summary b{font-size:23px;line-height:1.2;font-weight:600}.verbos summary .ipa{display:block;min-height:0}
+.verbos table{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:15px}.verbos caption{text-align:left;padding:8px 0;border-top:1px solid var(--line)}
+.verbos td{padding:4px 6px 4px 0}.verbos td[lang]{font-size:19px}
+.modoverbo{border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center}
+.modoverbo>.quem{grid-column:1/-1}.modoverbo .ing{font-size:20px;min-height:36px}.modoverbo .ipa{display:block;min-height:0}
+.modoverbo .n{display:flex;align-items:center;gap:7px;padding:0 12px;background:var(--cor);color:#fff}.modoverbo .n.toca{background:var(--sun);color:var(--noite)}.modoverbo .n svg{width:15px;height:15px;fill:currentColor}
+[hidden]{display:none!important}
+.vazio{padding:40px 0;color:var(--mute)}
+.guia{background:var(--soft);margin-top:48px;padding-block:36px 44px}
+.guia h2+p{margin-top:8px;max-width:66ch}
+.tons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;margin:20px 0 36px}
+.tons svg{display:block;width:100%;max-width:170px;height:64px;fill:none;stroke:var(--link);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.tons b{font-size:20px}
+.sons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:0 32px;margin:16px 0 0}
+.sons div{display:grid;grid-template-columns:68px minmax(0,1fr);border-top:1px solid var(--line);padding:10px 0}
+.sons dt{font-weight:700;color:var(--link);font-size:18px}.sons dd{margin:0}
+footer{background:var(--cor);color:#fff;padding-block:28px}
+footer p{margin:0 0 8px;max-width:70ch}
+dialog{border:0;padding:20px;width:100%;height:100%;max-width:none;max-height:none;background:#fff;color:#101a33;text-align:center}
+dialog[open]{display:grid;grid-template-rows:1fr auto;gap:16px}
+#gz{align-self:center;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+#gp{font-size:22px;color:#51607f;font-weight:400;line-height:1.4;font-family:system-ui,sans-serif}
+#gs{font:italic 400 19px/1.4 system-ui,sans-serif;color:#51607f}
+.dlg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;max-width:560px;width:100%;margin:auto}
+.dlg button{background:#eef3fd;color:var(--noite);min-height:54px}.dlg #gn{background:var(--cor);color:#fff}
+@media(max-width:600px){#contar button{padding:0 10px}#ritmo:has(#contar:not([hidden])) [data-ritmo]{padding:0 10px}html{scroll-padding-top:172px}header .w{padding-block:20px;gap:12px}.ing{font-size:23px}header #modos{display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:10px}#modos button{border-radius:10px;padding:0;min-height:46px;font-size:clamp(11px,3.45vw,15px)}.no .p{font-size:14px;letter-spacing:-.02em}}
+li .ipa,li .som{display:block}
+.pares{display:grid;gap:10px;margin:0 0 8px}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.par button{background:var(--soft);padding:12px 8px;display:grid;gap:1px;line-height:1.3;text-align:center;align-content:center}
+.par b{font-size:23px}.par .ipa{min-height:0;text-align:center;font-size:16px}.par .toca,.par .toca *{background:var(--sun);color:var(--noite)}
+.treino{margin:28px auto 0;padding:20px;border-radius:16px;background:var(--soft);text-align:center}
+.treino h3{margin:0 0 4px;font-size:20px}.treino .par{margin-top:14px}.treino .par button{background:var(--bg);box-shadow:inset 0 0 0 2px var(--line);min-height:64px}
+.treino .par .certa{background:var(--sun);color:var(--noite);box-shadow:none}.treino .par .errada{opacity:.55;text-decoration:line-through}
+.treino .acoes{justify-content:center}.treino .acoes button{background:var(--bg);display:inline-flex;align-items:center;gap:7px}.treino .acoes .forte{background:var(--cor)}.treino .acoes .toca{background:var(--sun);color:var(--noite)}
+.treino svg{width:15px;height:15px;fill:currentColor}
+.sonsdela{max-width:680px;margin:auto}.sonsdela ul{display:block}
+</style>
+</head>
+<body>
+<header><div class="w">
+<details id="versao"><summary>Versão __VERSAO__ · __DATA__ · O que mudou</summary><div></div></details>
+<div><h1>Inglês no bolso</h1>
+<p>Comece pelas __ESS__ frases essenciais: ouça no lento e repita em voz alta. Depois, siga um pouco por dia, com uma história, uma situação, um som difícil e a revisão de cinco minutos.</p>
+<div id="app" hidden><button id="instalar">Instalar no celular</button><p id="comoinstalar" role="status"></p></div></div>
+<div class="oi" lang="en" aria-hidden="true">Hi!</div>
+</div><div class="w" id="modos"><button data-modo="frases">Frases</button><button data-modo="vocab">Vocabulário</button><button data-modo="historias">Histórias</button><button data-modo="classes">Gramática</button><button data-modo="cenas">Situações</button><button data-modo="sons">Sons</button><button data-modo="mapas">Mapas</button><button data-modo="revisao">Revisão</button></div></header>
+<nav aria-label="Temas e busca"><div class="w">
+<input id="q" type="search" placeholder="Buscar: banheiro, airport, uórk…" aria-label="Buscar frase ou palavra" autocomplete="off">
+<div id="temas"></div>
+<div class="tempos" id="tempos" hidden><button data-faz="tempo" data-i="0">Presente</button><button data-faz="tempo" data-i="1">Passado</button><button data-faz="tempo" data-i="2">Futuro</button></div>
+<div id="ritmo"><span>Velocidade do som</span><div id="contar" hidden><button data-faz="conta" aria-label="Ouvir a história">Ouvir</button><button data-faz="repete" aria-label="Ouvir e repetir">Repetir</button></div><button data-ritmo="n">Normal</button><button data-ritmo="l">Lento</button></div>
+</div></nav>
+<main class="w" id="lista"></main>
+<div class="guia"><div class="w">
+<h2>A sílaba forte manda na palavra</h2>
+<p>Em inglês, uma sílaba sai forte e longa e as outras quase somem. Quem erra a sílaba forte costuma não ser entendido, mesmo com os sons certos. Aqui ela aparece em MAIÚSCULAS: hotel é “rrou-TÉL”.</p>
+<div class="tons">
+<div><svg viewBox="0 0 170 64" aria-hidden="true"><path d="M12 32H92"/><path d="M128 32h4"/></svg><b>WA</b>ter: forte no começo</div>
+<div><svg viewBox="0 0 170 64" aria-hidden="true"><path d="M12 32h4M54 32H158"/></svg>ho<b>TEL</b>: forte no fim</div>
+<div><svg viewBox="0 0 170 64" aria-hidden="true"><path d="M12 32h4M46 32H118M154 32h4"/></svg>ba<b>NA</b>na: forte no meio</div>
+<div><svg viewBox="0 0 170 64" aria-hidden="true"><path d="M12 32H92M128 32h4"/></svg><b>FA</b>mily: soa com duas sílabas, FÉM-li</div>
+</div>
+<h2>Como ler a pronúncia em português</h2>
+<p>Embaixo de cada frase há duas linhas: o alfabeto fonético, parecido com o dos dicionários, e em itálico o som como um brasileiro leria. É uma aproximação, então ouça o áudio junto.</p>
+<dl class="sons">
+<div><dt>â</dt><dd>“a” fechado e curto, como o último de “cama”. É o som mais comum do inglês: about</dd></div>
+<div><dt>ii, uu</dt><dd>vogal longa: sheep é “xiip”. Com uma letra só, é curta e frouxa: ship é “xip”</dd></div>
+<div><dt>th</dt><dd>língua entre os dentes e sopro, sem voz: think</dd></div>
+<div><dt>dh</dt><dd>língua entre os dentes, com voz: this</dd></div>
+<div><dt>rr</dt><dd>o “h” do inglês, um sopro como em “carro”: house é “rraus”</dd></div>
+<div><dt>r</dt><dd>sempre o “r” caipira de “porta”, mesmo no começo: red</dd></div>
+<div><dt>t’i, d’i</dt><dd>“t” e “d” secos, sem virar “tchi” nem “dji”: tea é “t’ii”</dd></div>
+<div><dt>x</dt><dd>como em “xícara”: shop é “xáp”</dd></div>
+<div><dt>tch, dj</dt><dd>como em “tchau” e “adjetivo”: chair, jam</dd></div>
+<div><dt>ng</dt><dd>termina no fundo da garganta, sem soltar o “g”: morning</dd></div>
+<div><dt>d no meio</dt><dd>nos Estados Unidos, o “t” entre vogais soa como um “d” rápido: water é “UÓ-dâr”</dd></div>
+<div><dt>s, z</dt><dd>no fim, “s” é só ar e “z” vibra: price, prize</dd></div>
+</dl>
+</div></div>
+<footer><div class="w">
+<p>O inglês daqui é o americano. Emergência: 911 nos Estados Unidos e no Canadá, 999 no Reino Unido, 112 na Irlanda e na União Europeia, 000 na Austrália.</p>
+<p>As vozes são geradas por computador, com o modelo aberto Kokoro. As fotos são reais, com licença <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, recortadas; o autor de cada uma está embaixo do mapa. Tudo está dentro deste arquivo e funciona sem internet.</p>
+<p>A pronúncia escrita parte do <a href="http://www.speech.cs.cmu.edu/cgi-bin/cmudict">CMU Pronouncing Dictionary</a>.</p>
+</div></footer>
+<button id="nova" hidden>Há uma versão nova. Toque para atualizar</button>
+<dialog id="grande" aria-label="Frase em tela cheia"><div id="gz"><div id="gt" lang="en"></div><div id="gp"></div><div id="gs"></div></div>
+<div class="dlg"><button id="gn">Normal</button><button id="gl">Lento</button><button id="gx">Fechar</button></div></dialog>
+<script id="dados" type="application/json">__DADOS__</script>
+<script id="fotos" type="application/json">__FOTOS__</script>
+<script id="sons" type="application/json">__SONS__</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const D=JSON.parse($('dados').textContent);
+const esc=s=>s.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const lisa=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const junta=s=>lisa(s).replace(/[^\p{L}\p{N}]/gu,'');
+const porId=Object.fromEntries(D.falas.map(f=>[f.id,f]));
+for(const m of ['frases','vocab'])for(const t of D[m])t.frases=t.frases.map(i=>porId[i]);
+const todos=[...D.frases,...D.vocab],itens=todos.flatMap(t=>t.frases);
+for(const f of D.falas){f.busca=lisa(f.t+' '+f.pt+' '+f.nota);f.junto=junta(f.t)+' '+junta(f.som)}
+const lembra=(k,padrao)=>{try{return JSON.parse(localStorage.getItem(k))??padrao}catch{return padrao}};
+const grava=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const sei=new Set(lembra('ingles-sei',[]));
+const guarda=()=>grava('ingles-sei',[...sei]);
+
+// Som: os mp3 ficam em base64 no arquivo e só são abertos quando tocados.
+let S=null,fim=null,fila=0;
+const urls={},player=new Audio();
+const url=k=>{
+  S??=JSON.parse($('sons').textContent);
+  return urls[k]??=URL.createObjectURL(new Blob([Uint8Array.from(atob(S[k]),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));
+};
+const pinta=(k,b)=>{
+  document.querySelectorAll('.toca').forEach(x=>x.classList.remove('toca'));
+  if(k)(b?[b]:document.querySelectorAll(`[data-som="${k}"]`)).forEach(x=>x.classList.add('toca'));
+};
+const toca=(k,b)=>new Promise(ok=>{
+  fim?.();fim=ok;
+  // Palavras, vocabulário, histórias e gramática não têm áudio lento próprio: tocam o normal mais devagar, sem mudar o tom.
+  const devagar=/^[vwg].*-l$/.test(k);
+  player.src=url(devagar?k.slice(0,-1)+'n':k);player.playbackRate=devagar?k[0]==='g'?.7:.65:1;pinta(k,b);
+  player.onended=player.onerror=()=>{pinta('');ok()};
+  player.play().catch(()=>{if(fim===ok)pinta('');ok()});
+});
+const para=()=>{fila++;player.pause();pinta('');fim?.();document.querySelectorAll('[data-tudo]').forEach(b=>b.textContent='Ouvir tudo');document.querySelectorAll('[data-nome]').forEach(b=>{b.textContent=b.dataset.nome;delete b.dataset.nome})};
+const semMovimento=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const espera=ms=>new Promise(r=>setTimeout(r,ms));
+async function tocaTudo(b){
+  const rodando=b.textContent==='Parar';para();if(rodando)return;
+  const eu=fila;b.textContent='Parar';
+  for(const li of [...b.closest('section').querySelectorAll('li')]){
+    for(const m of 'nl'){
+      if(eu!==fila)return;
+      if(m==='n')li.scrollIntoView({block:'center',behavior:semMovimento()?'auto':'smooth'});
+      await toca(li.dataset.id+'-'+m);
+      if(eu===fila)await espera(m==='n'?500:1300);
+    }
+  }
+  if(eu===fila)para();
+}
+
+const icone='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>';
+const cards=f=>f.forma?.length?`<div class="forma">${f.forma.map(([w,ipa,sig,som,pt])=>`<button data-card="${som}" aria-label="Ouvir ${esc(w)}, ${esc(sig)}"><b lang="en">${esc(w)}</b><i lang="en-fonipa">${esc(ipa)}</i><span class="som">${esc(pt)}</span>${esc(sig)}</button>`).join('')}</div>`:'';
+const porPalavra=f=>f.forma?.length?`<details class="abre"><summary>Palavra por palavra</summary>${cards(f)}</details>`:'';
+const linha=f=>`<li data-id="${f.id}"><div><div class="pt">${esc(f.pt)}</div>${texto(f)}</div>
+<div class="ac"><button class="n" data-som="${f.id}-n" aria-label="Ouvir normal: ${esc(f.pt)}">${icone}Normal</button><button class="l" data-som="${f.id}-l" aria-label="Ouvir lento: ${esc(f.pt)}">${icone}Lento</button>
+${/^[fv]/.test(f.id)?`<label><input type="checkbox" id="sei-${f.id}" ${sei.has(f.id)?'checked':''}>Já sei</label>`:''}</div>${f.nota?`<div class="nota">${esc(f.nota)}</div>`:''}${porPalavra(f)}</li>`;
+const conta=fs=>`${fs.filter(f=>sei.has(f.id)).length} de ${fs.length} aprendidas`;
+const bloco=(t,fs)=>`<section><div class="top"><div><h2>${esc(t)}</h2><span>${conta(fs)}</span></div><button data-tudo>Ouvir tudo</button></div><ul>${fs.map(linha).join('')}</ul></section>`;
+
+const abas={
+  frases:[['ess','Essenciais'],['tudo','Todas'],['falta','Falta aprender'],...D.frases.map(t=>[t.id,t.pt])],
+  vocab:[...D.vocab.map(t=>[t.id,t.pt]),['tudo','Todas'],['falta','Falta aprender']],
+  historias:D.historias.map(h=>[h.id,h.pt]),
+  classes:D.classes.map(c=>[c.id,c.pt]),
+  cenas:[['','Todas'],...D.cenas.map(c=>[c.id,c.pt])],
+  sons:D.sons.map(s=>[s.id,s.pt]),
+  mapas:D.mapas.map(m=>[m.id,m.t]),
+  revisao:[],
+};
+const aba={frases:'ess',vocab:D.vocab[0].id,historias:D.historias[0].id,classes:D.classes[0].id,cenas:'',sons:D.sons[0].id,mapas:D.mapas[0].id};
+let modo='frases',vistos=[];
+let novas=true;
+function desenhaAbas(){
+  novas=true;
+  $('temas').innerHTML=abas[modo].map(([i,t])=>`<button data-aba="${i}">${esc(t)}</button>`).join('');
+}
+// A guia ativa fica no centro da faixa de cima.
+function centra(suave){
+  const faixa=$('temas'),b=faixa.querySelector('[aria-pressed=true]');if(!b)return faixa.scrollTo(0,0);
+  const f=faixa.getBoundingClientRect(),r=b.getBoundingClientRect();
+  faixa.scrollTo({left:faixa.scrollLeft+r.left+r.width/2-f.left-f.width/2,behavior:suave&&!semMovimento()?'smooth':'auto'});
+}
+const telas={historias:mostraHistoria,classes:mostraClasse,cenas:mostraCena,sons:mostraSons,mapas:mostraMapa,revisao:mostraRevisao};
+function mostra(){
+  para();
+  const lista=!telas[modo];
+  $('q').hidden=!lista;$('temas').hidden=modo==='revisao';
+  $('tempos').hidden=$('contar').hidden=modo!=='historias';document.querySelector('#ritmo>span').hidden=modo==='historias';
+  document.querySelectorAll('[data-modo]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.modo===modo));
+  document.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.aba===aba[modo]));
+  vistos=[];centra(!novas);novas=false;
+  if(!lista)return telas[modo]();
+  const q=lisa($('q').value.trim()),qj=junta(q);
+  const temas=D[modo].map(t=>[t.pt,t.frases]),a=aba[modo];
+  let r;
+  if(q)r=[...todos,{pt:'Situações',frases:D.falas.filter(f=>f.id[0]==='s')},{pt:'Histórias e gramática',frases:D.falas.filter(f=>f.id[0]==='g')}].map(t=>[(D.vocab.includes(t)?'Vocabulário: ':D.frases.includes(t)?'Frases: ':'')+t.pt,t.frases.filter(f=>q.split(/\s+/).every(p=>f.busca.includes(p))||(qj&&f.junto.includes(qj)))]);
+  else if(a==='ess')r=[['Frases essenciais',itens.filter(f=>f.ess)]];
+  else if(a==='tudo')r=temas;
+  else if(a==='falta')r=temas.map(([t,fs])=>[t,fs.filter(f=>!sei.has(f.id))]);
+  else r=temas.filter((_,i)=>D[modo][i].id===a);
+  vistos=r.filter(([,fs])=>fs.length);
+  $('lista').innerHTML=vistos.map(x=>bloco(...x)).join('')||`<p class="vazio">${q?'Nada encontrado. Tente outra palavra, em português ou inglês.':'Você já marcou tudo aqui como aprendido.'}</p>`;
+  if(q)document.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-pressed',false));
+}
+
+const topo=()=>{const n=document.querySelector('nav');if(scrollY>n.offsetTop)scrollTo(0,$('lista').offsetTop-n.offsetHeight)};
+const sobe=()=>scrollTo(0,document.querySelector('nav').offsetTop);
+const ouve=f=>`<div class="ouve"><button data-som="${f.id}-n" aria-label="Ouvir normal">${icone}Normal</button><button data-som="${f.id}-l" aria-label="Ouvir lento">${icone}Lento</button></div>`;
+const texto=(f,marcas)=>`<button class="ing" lang="en" data-tela="${f.id}" title="Mostrar em tela cheia">${marcas?esc(f.t).replace(marcas,'<mark>$&</mark>'):esc(f.t)}</button><span class="ipa" lang="en-fonipa">/${esc(f.ipa)}/</span><span class="som">${esc(f.som)}</span>`;
+const mistura=l=>{l=[...l];for(let i=l.length;i>1;){const j=Math.floor(Math.random()*i--);[l[i],l[j]]=[l[j],l[i]]}return l};
+
+// Histórias: as mesmas frases em presente, passado e futuro.
+const TEMPOS=['O presente serve para hábitos. Com he, she e it, o verbo ganha “s”: she tells, it takes.','A marca verde mostra a data e o verbo no passado. Muitos mudam de forma: go vira went, buy vira bought.','A marca verde mostra a data e o “will”, que faz o futuro. Depois dele, o verbo fica na forma básica.'];
+const DATA='(?:Every|Last|Next|Yesterday|Tomorrow)(?: (?:morning|day|year|Monday|Friday|Saturday|Sunday))?';
+const PASSADO='went|bought|was|talked|spoke|understood|felt|took|got|read|wrote|had|ate|left|flew|showed|slept|watched|saw|brought|chose|drank|paid|looked|asked|told|found|came|drove|swam|ran';
+const MARCAS=[new RegExp('^'+DATA,'g'),new RegExp(`^${DATA}|\\b(?:${PASSADO})\\b`,'g'),new RegExp(`^${DATA}|\\bwill\\b`,'g')];
+let tempo=0;
+function mostraHistoria(){
+  const h=D.historias.find(h=>h.id===aba.historias);
+  document.querySelectorAll('#tempos button').forEach((b,i)=>b.setAttribute('aria-pressed',i===tempo));
+  $('lista').innerHTML=`<section class="conto"><div class="top"><h2>${esc(h.pt)}</h2></div><p class="sub"><span lang="en">${esc(h.en)}</span>. ${esc(h.texto)}</p><p class="sub">${TEMPOS[tempo]} Em “Repetir”, há uma pausa depois de cada frase para você falar.</p>
+<ul>${h.tempos[tempo].map(([id,pt])=>{
+    const f=porId[id];
+    return `<li data-id="${id}"><div><div class="pt">${esc(pt)}</div>${texto(f,MARCAS[tempo])}</div><div class="ac"><button class="n" data-som="${id}-n" aria-label="Ouvir normal: ${esc(pt)}">${icone}Normal</button><button class="l" data-som="${id}-l" aria-label="Ouvir lento: ${esc(pt)}">${icone}Lento</button></div>${porPalavra(f)}</li>`;
+  }).join('')}</ul></section>`;
+}
+// Toca a história inteira; em "repetir", deixa uma pausa do tamanho da frase para falar junto.
+async function contaHistoria(b,pausa){
+  const rodando=b.textContent==='Parar',nome=b.textContent;para();if(rodando)return;
+  const eu=fila;b.dataset.nome=nome;b.textContent='Parar';
+  for(const li of [...$('lista').querySelectorAll('li')]){
+    li.classList.add('agora');li.scrollIntoView({block:'center',behavior:semMovimento()?'auto':'smooth'});
+    await toca(li.dataset.id+'-'+ritmo);
+    if(eu===fila)await espera(pausa?Math.max(1500,(player.duration||1)*1000/player.playbackRate*1.4):600);
+    li.classList.remove('agora');
+    if(eu!==fila)return;
+  }
+  para();
+}
+
+// Gramática: o verbo ou adjetivo abre as suas formas ao toque.
+function mostraClasse(){
+  const c=D.classes.find(c=>c.id===aba.classes),formas=c.itens.filter(x=>x[0]==='v'),resto=c.itens.filter(x=>x[0]!=='v');
+  $('lista').innerHTML=`<section><div class="top"><h2>${esc(c.pt)}</h2>${resto.length?'<button data-tudo>Ouvir tudo</button>':''}</div><p class="sub">${esc(c.texto)}</p>
+${formas.length?`<div class="verbos">${formas.map(([,id,,tres])=>{const f=porId[id];return `<details data-formas="${id}"><summary><b lang="en">${esc(f.t)}</b><span><span class="pt">${esc(f.pt)}</span>${tres?`<span class="ipa" lang="en">${esc(tres)}</span>`:`<span class="ipa" lang="en-fonipa">/${esc(f.ipa)}/</span>`}<span class="som">${esc(f.som)}</span></span></summary></details>`}).join('')}</div>`:''}
+<ul>${resto.map(([,id])=>linha(porId[id])).join('')}</ul></section>`;
+}
+function abreFormas(d){
+  const id=d.dataset.formas,c=D.classes.find(c=>c.id===aba.classes),[,,lista,tres]=c.itens.find(x=>x[0]==='v'&&x[1]===id);
+  // Marca o verbo ou o adjetivo e os auxiliares que fazem o tempo.
+  const frase=i=>porId[lista[i][1]].t.split(' ')[1];
+  const marcas=tres?new RegExp(`\\b(?:have already|going to|will|do(?:n&#39;t)?|did(?:n&#39;t)?|${[...tres.split(', '),frase(1),frase(2)].join('|')})\\b`,'gi'):/^(?:Very|Too|Not|The most|More)\b|\b\w+(?:er|est)\b|\b(?:best|worst|worse)\b/gi;
+  d.insertAdjacentHTML('beforeend',lista.map(([nome,g,pt])=>`<div class="modoverbo"><span class="quem">${esc(nome)}</span><div>${texto(porId[g],marcas)}<div>${esc(pt)}</div></div><button class="n" data-card="${g}" aria-label="Ouvir ${esc(pt)}">${icone}Ouvir</button></div>`).join(''));
+}
+// O conteúdo das partes que abrem só é montado no primeiro toque.
+$('lista').addEventListener('toggle',e=>{
+  const d=e.target;if(!d.open)return;
+  if(d.dataset.formas){if(d.children.length===1)abreFormas(d);para();toca(d.dataset.formas+'-'+ritmo)}
+},true);
+
+// Situações: a outra pessoa fala, você escolhe a resposta e a conversa segue por ela.
+let cena=null;
+const papos={}; // cada conversa continua de onde parou ao trocar de tema
+let semAjuda=lembra('ingles-sem-ajuda',false);
+const feitas=lembra('ingles-cenas',{});
+const abrePasso=n=>{const p=cena.c.passos[n];cena.falas.push({id:p.fala});cena.respostas=mistura(p.respostas).map(([id,vai,serve])=>({id,vai,serve}))};
+function mostraCena(){
+  const c=D.cenas.find(c=>c.id===aba.cenas);
+  if(!c){
+    $('lista').innerHTML=`<section><div class="top"><h2>Situações reais</h2></div><p class="sub">Escolha uma cena. Você ouve a outra pessoa, escolhe o que responder e a conversa segue conforme a sua resposta.</p><div class="cenas">${D.cenas.map(c=>`<button data-faz="abre" data-cena="${c.id}"><b>${esc(c.pt)}</b><span>${esc(c.texto)}</span>${feitas[c.id]?'<i>Já treinada</i>':''}</button>`).join('')}</div></section>`;
+    return;
+  }
+  cena=papos[c.id];
+  if(!cena){cena=papos[c.id]={c,falas:[],respostas:[],comecou:false};abrePasso('1')}
+  pintaCena();
+}
+function pintaCena(){
+  const {c,falas,respostas,comecou}=cena;
+  const cabeca=`<div class="top"><div><h2>${esc(c.pt)}</h2></div><label class="chave"><input type="checkbox" id="semajuda" ${semAjuda?'checked':''}>Sem ajuda</label></div><p class="sub">${esc(c.texto)}${semAjuda?' Sem ajuda: entenda pelo som. Toque em “Mostrar” se precisar.':''}</p>`;
+  if(!comecou){
+    $('lista').innerHTML=`<section class="papo">${cabeca}<div class="acoes"><button class="forte" data-faz="comeca">Começar a conversa</button></div></section>`;return;
+  }
+  $('lista').innerHTML=`<section class="papo">${cabeca}${falas.map((x,i)=>{
+    const f=porId[x.id],oculta=semAjuda&&!x.eu&&!x.aberta&&i===falas.length-1&&respostas.length;
+    return `<div class="fala${x.eu?' eu':''}" data-i="${i}"><span class="quem">${x.eu?'Você':'A outra pessoa'}</span>${oculta?'<span>O que você ouviu?</span>':`${texto(f)}<span>${esc(f.pt)}</span>`}${ouve(f)}${oculta?`<div class="ouve"><button data-faz="revela" data-i="${i}">Mostrar</button></div>`:x.eu?'':porPalavra(f)}</div>`;
+  }).join('')}${respostas.length?`<h3>O que você responde?</h3>${respostas.map((r,i)=>{
+    const f=porId[r.id];
+    return `<div class="resp"><button data-faz="responde" data-i="${i}" ${r.errada?'disabled':''}><span class="z" lang="en">${esc(f.t)}</span><span class="som">${esc(f.som)}</span>${semAjuda&&!r.errada?'':`<span>${esc(f.pt)}</span>`}</button><button class="ouvir" data-card="${f.id}" aria-label="Ouvir ${esc(f.t)}">${icone}Ouvir</button>${r.errada?`<p class="porque" role="status">${esc(r.vai)}</p>`:''}</div>`;
+  }).join('')}`:`<h3 role="status">Conversa completa!</h3><p class="sub">As frases que você usou entram primeiro na revisão diária.</p><div class="acoes"><button class="forte" data-faz="refaz">Refazer com outras respostas</button><button data-faz="abre" data-cena="${proxima(c).id}">Próxima: ${esc(proxima(c).pt)}</button></div>`}</section>`;
+}
+const proxima=c=>D.cenas[(D.cenas.indexOf(c)+1)%D.cenas.length];
+const vaiPara=i=>document.querySelector(`.fala[data-i="${i}"]`)?.scrollIntoView({block:'start',behavior:semMovimento()?'auto':'smooth'});
+const faz={
+  tempo(b){
+    // Continua na mesma frase, agora no outro tempo.
+    const linhas=()=>[...$('lista').querySelectorAll('li')],base=document.querySelector('nav').getBoundingClientRect().bottom;
+    const i=linhas().findIndex(l=>l.getBoundingClientRect().bottom>base+40),antes=linhas()[i].getBoundingClientRect().top;
+    para();tempo=+b.dataset.i;mostraHistoria();
+    if(antes<base+80)scrollBy(0,linhas()[i].getBoundingClientRect().top-antes);
+  },
+  conta(b){contaHistoria(b,false)},repete(b){contaHistoria(b,true)},
+  abre(b){const p=papos[b.dataset.cena];if(p&&!p.respostas.length)delete papos[b.dataset.cena];vaiAba(b.dataset.cena)},
+  comeca(){cena.comecou=true;pintaCena();sobe();toca(cena.falas[0].id+'-'+ritmo)},
+  refaz(){delete papos[cena.c.id];mostraCena();faz.comeca()},
+  revela(b){cena.falas[b.dataset.i].aberta=true;pintaCena()},
+  async responde(b){
+    const r=cena.respostas[b.dataset.i];para();
+    if(!r.serve){r.errada=true;pintaCena();return}
+    const eu=fila,esta=cena;
+    esta.falas.push({id:r.id,eu:true});abrePasso(r.vai);
+    const usadas=feitas['frases']??=[];if(!usadas.includes(r.id))usadas.push(r.id);
+    if(!esta.respostas.length)feitas[esta.c.id]=1;
+    grava('ingles-cenas',feitas);
+    pintaCena();vaiPara(esta.falas.length-2);
+    await toca(r.id+'-'+ritmo);await espera(350);
+    if(eu===fila&&cena===esta)toca(esta.falas.at(-1).id+'-'+ritmo);
+  },
+  vira(b){const f=porId[b.dataset.id];if(b.classList.contains('oculto'))b.classList.remove('oculto');const mesmo=b.classList.contains('toca');para();if(!mesmo)toca(f.id+'-'+ritmo,b)},
+  mostraResposta(){rev.aberta=true;mostraRevisao();sobe();toca(rev.fila[0].id+'-'+ritmo)},
+  acertei(){anota(true)},errei(){anota(false)},
+  ouveTreino(){para();tocaTreino()},
+  escolhe(b){treino.foi=+b.dataset.i;treino.total++;if(treino.foi===treino.certa)treino.acertos++;para();pintaTreino();tocaTreino()},
+  outroPar(){para();novaRodada(D.sons.find(s=>s.id===treino.id));pintaTreino();tocaTreino()},
+  mais(){progresso.extra+=5;grava('ingles-revisao',progresso);rev=null;mostraRevisao()},
+};
+
+// Sons: pares que os brasileiros confundem. No treino toca uma das duas palavras e você diz qual foi.
+let treino=null;
+function novaRodada(s){
+  const outros=s.pares.filter(p=>p!==treino.par);
+  Object.assign(treino,{par:outros[Math.floor(Math.random()*outros.length)],certa:Math.floor(Math.random()*2),foi:null});
+}
+function mostraSons(){
+  const s=D.sons.find(s=>s.id===aba.sons);
+  if(s.pares.length&&treino?.id!==s.id){treino={id:s.id,acertos:0,total:0};novaRodada(s)}
+  $('lista').innerHTML=`<section class="sonsdela"><div class="top"><h2>${esc(s.pt)}</h2></div><p class="sub">${esc(s.texto)}${s.pares.length?' Toque nas duas palavras de cada par e compare.':''}</p>
+${s.pares.length?`<div class="pares">${s.pares.map(p=>`<div class="par">${p.map(w=>`<button data-card="${w.k}"><b lang="en">${esc(w.t)}</b><span class="ipa" lang="en-fonipa">/${esc(w.ipa)}/</span><span class="som">${esc(w.som)}</span><span>${esc(w.pt)}</span></button>`).join('')}</div>`).join('')}</div><div class="treino" id="treino"></div>`:''}
+${s.lista.length?`<ul>${s.lista.map(w=>`<li><div><button class="ing" lang="en" data-card="${w.k}">${esc(w.t)}</button><span class="ipa" lang="en-fonipa">/${esc(w.ipa)}/</span><span class="som">${esc(w.som)}</span><div>${esc(w.pt)}</div></div><div class="ac"><button class="n" data-som="${w.k}-n" aria-label="Ouvir normal: ${esc(w.t)}">${icone}Normal</button><button class="l" data-som="${w.k}-l" aria-label="Ouvir lento: ${esc(w.t)}">${icone}Lento</button></div>${w.nota?`<div class="nota">${esc(w.nota)}</div>`:''}</li>`).join('')}</ul>`:''}</section>`;
+  pintaTreino();
+}
+function pintaTreino(){
+  if(!$('treino'))return;
+  const {par,certa,foi,acertos,total}=treino,fim=foi!==null;
+  $('treino').innerHTML=`<h3>Treino de ouvido</h3><div role="status">${fim?(foi===certa?'Isso!':`Era “${esc(par[certa].t)}”, ${esc(par[certa].pt)}.`):'Ouça e toque na palavra que você ouviu.'}${total?` Acertos: ${acertos} de ${total}.`:''}</div>
+<div class="acoes"><button data-faz="ouveTreino">${icone}Ouvir</button>${fim?'<button class="forte" data-faz="outroPar">Próxima</button>':''}</div>
+<div class="par">${par.map((w,i)=>`<button data-faz="escolhe" data-i="${i}" ${fim?'disabled':''} class="${fim?(i===certa?'certa':i===foi?'errada':''):''}"><b lang="en">${esc(w.t)}</b></button>`).join('')}</div>`;
+}
+const tocaTreino=()=>toca(treino.par[treino.certa].k+'-'+ritmo,document.querySelector('[data-faz=ouveTreino]'));
+
+// Mapas mentais: um tema no centro e, em volta, as palavras com foto.
+let esconde=false;
+let F=null;
+const foto=id=>{F??=JSON.parse($('fotos').textContent);return 'data:image/webp;base64,'+F[D.fotos[id].arquivo]};
+function mostraMapa(){
+  const m=D.mapas.find(m=>m.id===aba.mapas);
+  const no=id=>{const f=porId[id];return `<button class="no${esconde?' oculto':''}" data-faz="vira" data-id="${id}"><img src="${foto(id)}" alt="${esconde?'Foto':esc(f.pt)}"><b lang="en">${esc(f.t)}</b><span class="som">${esc(f.som)}</span><span class="t">${esc(f.pt)}</span><span class="que">Toque para ver</span></button>`};
+  const metade=Math.ceil(m.itens.length/2);
+  $('lista').innerHTML=`<section><div class="top"><h2><span lang="en">${esc(m.t)}</span> ${esc(m.pt)}</h2><label class="chave"><input type="checkbox" id="esconde" ${esconde?'checked':''}>Esconder as palavras</label></div><p class="sub">${esc(m.dica)} ${esconde?'Diga a palavra olhando a foto e toque para conferir.':'Toque em cada foto para ouvir.'}</p>
+<div class="mapa"><svg aria-hidden="true"></svg><div class="lado">${m.itens.slice(0,metade).map(no).join('')}</div><button class="meio" data-card="${m.audio}" aria-label="Ouvir ${esc(m.t)}, ${esc(m.pt)}"><b lang="en">${esc(m.t)}</b><span>${esc(m.som)}</span></button><div class="lado">${m.itens.slice(metade).map(no).join('')}</div></div>
+<details class="cred"><summary>Autores das fotos</summary>${m.itens.map(id=>{const f=D.fotos[id];return `<p>${esc(porId[id].pt)}: <a href="${esc(f.origem)}" target="_blank" rel="noopener">${esc(f.titulo.length>70?f.titulo.slice(0,70)+'…':f.titulo)}</a>, de ${esc(f.autor)}, ${f.licenca}, recortada.</p>`}).join('')}</details></section>`;
+  ligaMapa();
+}
+function ligaMapa(){
+  const mapa=document.querySelector('.mapa');if(!mapa)return;
+  const o=mapa.getBoundingClientRect(),c=mapa.querySelector('.meio').getBoundingClientRect();
+  const cx=c.left+c.width/2-o.left,cy=c.top+c.height/2-o.top;
+  mapa.firstElementChild.innerHTML=[...mapa.querySelectorAll('.no')].map(n=>{
+    const r=n.getBoundingClientRect(),y=r.top+r.height/2-o.top,x=(r.left<c.left?r.right:r.left)-o.left;
+    return `<path d="M${cx} ${cy}Q${cx} ${y} ${x} ${y}"/>`;
+  }).join('');
+}
+new ResizeObserver(ligaMapa).observe($('lista'));
+
+// Revisão: o que você acerta volta em 1, 2, 4, 8 e 16 dias; o que erra volta amanhã.
+const VOLTA=[1,2,4,8,16],POR_DIA=15,NOVAS=8;
+const dia=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+const progresso=Object.assign({itens:{},dia:0,novas:0,feitas:0,extra:0},lembra('ingles-revisao',{}));
+let rev=null;
+function montaFila(){
+  const hoje=dia();
+  if(progresso.dia!==hoje)Object.assign(progresso,{dia:hoje,novas:0,feitas:0,extra:0});
+  const vence=Object.entries(progresso.itens).filter(([id,[,d]])=>d<=hoje&&porId[id]).sort((a,b)=>a[1][1]-b[1][1]).map(x=>x[0]);
+  const ess=itens.filter(f=>f.ess).map(f=>f.id),fotos=D.mapas.flatMap(m=>m.itens),ordem=[];
+  ess.forEach((id,i)=>ordem.push(id,fotos[i]));
+  const novas=[...new Set([...(feitas['frases']||[]),...ordem,...fotos,...itens.map(f=>f.id)])].filter(id=>porId[id]&&!progresso.itens[id]&&!sei.has(id));
+  const antigas=vence.slice(0,Math.max(0,POR_DIA+progresso.extra-progresso.feitas));
+  const vagas=Math.max(0,Math.min(NOVAS+progresso.extra-progresso.novas,POR_DIA+progresso.extra-progresso.feitas-antigas.length));
+  rev={fila:[...antigas,...novas.slice(0,vagas)].map(id=>({id})),aberta:false,feitos:0,certos:0};
+  rev.total=rev.fila.length;
+}
+function anota(certo){
+  const x=rev.fila.shift(),hoje=dia(),antes=progresso.itens[x.id];
+  if(!x.denovo){
+    if(!antes)progresso.novas++;
+    progresso.feitas++;rev.feitos++;if(certo)rev.certos++;
+    const caixa=certo?Math.min((antes?.[0]??-1)+1,VOLTA.length-1):-1;
+    progresso.itens[x.id]=[caixa,hoje+(certo?VOLTA[caixa]:1)];
+    grava('ingles-revisao',progresso);
+  }
+  if(!certo)rev.fila.push({id:x.id,denovo:true});
+  rev.aberta=false;para();mostraRevisao();
+}
+function mostraRevisao(){
+  if(!rev||progresso.dia!==dia()||(!rev.fila.length&&!rev.feitos))montaFila();
+  const cabeca='<div class="top"><h2>Revisão de hoje</h2></div>';
+  if(!rev.fila.length){
+    const amanha=Object.values(progresso.itens).filter(([,d])=>d<=dia()+1).length;
+    $('lista').innerHTML=`<section class="volta">${cabeca}<p class="alvo" role="status">Pronto por hoje!</p><p class="sub" style="margin:8px auto 0">${rev.feitos?`Você acertou ${rev.certos} de ${rev.feitos} de primeira. `:''}Amanhã voltam ${amanha} para rever.</p><div class="acoes"><button data-faz="mais">Estudar mais 5</button></div></section>`;
+    return;
+  }
+  const {id,denovo}=rev.fila[0],f=porId[id];
+  $('lista').innerHTML=`<section class="volta">${cabeca}<div class="barra" role="progressbar" aria-label="Progresso" aria-valuemin="0" aria-valuemax="${rev.total}" aria-valuenow="${rev.feitos}"><i style="width:${100*rev.feitos/rev.total}%"></i></div>
+${D.fotos[id]?`<img src="${foto(id)}" alt="">`:''}<p class="alvo">${esc(f.pt)}</p><p class="sub" style="margin:6px auto 0">${rev.aberta?'':denovo?'De novo: diga em voz alta, em inglês.':'Diga em voz alta, em inglês.'}</p>
+${rev.aberta?`${texto(f)}${f.nota?`<p class="sub" style="margin:8px auto 0">${esc(f.nota)}</p>`:""}${ouve(f)}${porPalavra(f)}<div class="acoes"><button data-faz="errei">Errei</button><button class="forte" data-faz="acertei">Acertei</button></div>`:'<div class="acoes"><button class="forte" data-faz="mostraResposta">Mostrar resposta</button></div>'}</section>`;
+}
+$('q').addEventListener('input',mostra);
+$('temas').addEventListener('click',e=>{
+  const b=e.target.closest('[data-aba]');if(b)vaiAba(b.dataset.aba);
+});
+function vaiAba(a){aba[modo]=a;$('q').value='';mostra();topo()}
+function vaiModo(m){modo=m;$('q').value='';desenhaAbas();mostra()}
+
+// Arrastar para os lados troca de tema; depois do último, passa para a próxima guia do topo.
+function vizinha(passo){
+  const lista=abas[modo].map(x=>x[0]),i=lista.indexOf(aba[modo])+passo;
+  if(lista[i]!==undefined&&modo!=='revisao')return ()=>vaiAba(lista[i]);
+  const modos=Object.keys(abas),m=modos[modos.indexOf(modo)+passo];
+  return m&&(()=>{const l=abas[m];if(l.length)aba[m]=l.at(passo>0?0:-1)[0];vaiModo(m);topo()});
+}
+let arrasto=null;
+const solta=()=>{const l=$('lista');l.style.transition=semMovimento()?'':'transform .18s';l.style.transform='';arrasto=null};
+document.addEventListener('touchstart',e=>{
+  if(!e.target.closest('#lista,.guia,header')){arrasto=null;return}
+  if(e.touches.length>1){if(arrasto?.vale)solta();arrasto=null;return}
+  const t=e.touches[0];arrasto={x:t.clientX,y:t.clientY,dx:0,vale:false};
+},{passive:true});
+document.addEventListener('touchmove',e=>{
+  if(!arrasto)return;
+  const t=e.touches[0],dx=t.clientX-arrasto.x,dy=t.clientY-arrasto.y;
+  if(!arrasto.vale){
+    if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){arrasto=null;return}
+    if(Math.abs(dx)<14||Math.abs(dx)<1.5*Math.abs(dy))return;
+    arrasto.vale=true;
+  }
+  if(e.cancelable)e.preventDefault(); // o arrasto é nosso, a página não rola junto
+  arrasto.dx=dx;
+  if(!semMovimento()){const l=$('lista');l.style.transition='none';l.style.transform=`translateX(${vizinha(dx<0?1:-1)?dx:dx/5}px)`}
+},{passive:false});
+document.addEventListener('touchend',()=>{
+  if(!arrasto?.vale){arrasto=null;return}
+  const {dx}=arrasto,passo=dx<0?1:-1,vai=Math.abs(dx)>60&&vizinha(passo);
+  if(!vai)return solta();
+  arrasto=null;vai();
+  const l=$('lista');l.style.transition='none';
+  if(semMovimento()){l.style.transform='';return}
+  l.style.transform=`translateX(${passo*innerWidth*.6}px)`;l.offsetWidth;solta();
+});
+document.addEventListener('touchcancel',solta);
+$('modos').addEventListener('click',e=>{
+  const b=e.target.closest('[data-modo]');if(!b)return;
+  vaiModo(b.dataset.modo);
+});
+let ritmo='n';
+try{if(localStorage.getItem('ingles-ritmo')==='l')ritmo='l'}catch{}
+const mostraRitmo=()=>document.querySelectorAll('[data-ritmo]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ritmo===ritmo));
+$('ritmo').addEventListener('click',e=>{
+  const b=e.target.closest('[data-ritmo]');if(!b)return;
+  ritmo=b.dataset.ritmo;mostraRitmo();
+  try{localStorage.setItem('ingles-ritmo',ritmo)}catch{}
+});
+mostraRitmo();
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('[data-faz]');if(b)faz[b.dataset.faz](b)});
+let atual=null;
+$('lista').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if('tudo' in b.dataset)return tocaTudo(b);
+  if(b.dataset.faz)return faz[b.dataset.faz](b);
+  if(b.dataset.card){const mesmo=b.classList.contains('toca');para();if(!mesmo)toca(b.dataset.card+'-'+ritmo,b);return}
+  if(b.dataset.som){const k=b.dataset.som,mesmo=b.classList.contains('toca');para();if(!mesmo)toca(k);return}
+  if(!b.dataset.tela)return;
+  atual=porId[b.dataset.tela];
+  $('gt').textContent=atual.t;$('gp').textContent='/'+atual.ipa+'/';$('gs').textContent=atual.som;
+  const maior=Math.max(...atual.t.split(/\s+/).map(w=>w.length));
+  $('gt').style.fontSize=`clamp(34px,${Math.min(28,140/maior,110/Math.sqrt(atual.t.length))}vw,150px)`;
+  $('grande').showModal();
+});
+$('lista').addEventListener('change',e=>{
+  if(e.target.id==='semajuda'){semAjuda=e.target.checked;grava('ingles-sem-ajuda',semAjuda);pintaCena();return}
+  if(e.target.id==='esconde'){esconde=e.target.checked;mostraMapa();return}
+  if(e.target.type!=='checkbox')return;
+  const id=e.target.closest('li').dataset.id;
+  e.target.checked?sei.add(id):sei.delete(id);guarda();
+  if(vistos.length)document.querySelectorAll('#lista section').forEach((s,i)=>s.querySelector('.top span').textContent=conta(vistos[i][1]));
+});
+$('gn').onclick=()=>{para();toca(atual.id+'-n')};
+$('gl').onclick=()=>{para();toca(atual.id+'-l')};
+$('gx').onclick=()=>$('grande').close();
+$('grande').addEventListener('close',para);
+$('versao').lastElementChild.innerHTML=D.versoes.map(([n,d,l])=>`<h3>Versão ${esc(n)} · ${esc(d)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('');
+desenhaAbas();
+mostra();
+
+// Instalar como app: só na página publicada, não no arquivo baixado nem dentro de outra página.
+if(location.protocol==='https:'&&top===self&&'serviceWorker' in navigator){
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+  navigator.serviceWorker.addEventListener('message',e=>{if(e.data==='versao-nova')$('nova').hidden=false});
+  $('nova').onclick=()=>location.reload();
+  let convite=null;
+  const diz=t=>$('comoinstalar').textContent=t;
+  $('app').hidden=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();convite=e;$('instalar').hidden=false;diz('')});
+  addEventListener('appinstalled',()=>{convite=null;$('instalar').hidden=true;diz('Instalado. Abra pelo ícone azul “Inglês” na tela do celular.')});
+  $('instalar').onclick=async()=>{
+    if(convite){const c=convite;convite=null;c.prompt();await c.userChoice;return}
+    diz(/iPhone|iPad|iPod/.test(navigator.userAgent)
+      ?'No Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.'
+      :'Abra esta página no Chrome, toque no menu ⋮ e depois em “Adicionar à tela inicial” ou “Instalar app”. Se já instalou, procure o ícone “Inglês”.');
+  };
+}
+}
+</script>
+</body>
+</html>

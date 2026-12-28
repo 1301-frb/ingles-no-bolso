@@ -1,0 +1,22 @@
+# id|palavra do centro|português|dica|palavras do vocabulário, separadas por ponto e vírgula
+transport|transport|transporte|Em inglês se diz “by car”, “by train”, “by bus”: sempre com “by”.|airplane;train;car;bus;taxi;bicycle
+water|water|água|A palavra que vem antes diz o tipo: ice water, mineral water.|hot water;ice water;mineral water;ice cube
+shop|shop|loja|Em inglês, a descrição vem antes: flower shop é “flor loja”.|coffee shop;flower shop;bookstore;convenience store;pharmacy;market
+city|city|cidade|Lugares que você vai procurar em qualquer cidade.|airport;hotel;restaurant;museum;library;bar
+machine|machine|máquina|Aparelhos de casa e do trabalho.|washing machine;refrigerator;television;computer;elevator;camera
+phone|phone|telefone|“Phone” aparece em earphones, cell phone e headphones.|phone;cell phone;earphones;charger;battery
+light|light|luz|“Light” é luz. Como adjetivo, também é leve ou claro.|traffic light;street light;light bulb;lamp;lighter
+fire|fire|fogo|“Fire” também é demitir: “you're fired!”.|volcano;fire extinguisher;lighter;light bulb
+ice|ice|gelo|“Ice” é gelo; “iced” é com gelo.|ice water;iced coffee;ice cream;ice cube;refrigerator
+tea|tea|chá|Junte outra palavra e forme: teapot, teacup, tea leaves.|green tea;black tea;tea leaves;teapot;teacup
+drink|drink|bebida|Como verbo, “drink” é beber: drink, drank, drunk.|beer;red wine;cocktail;wine glass;juice;milk
+fruit|fruit|fruta|“Fruit” quase nunca vai para o plural.|apple;mango;fruit;juice;jam;nuts
+vegetable|vegetable|legume, verdura|Conte três sílabas, com a força na primeira.|vegetables;lettuce;spinach;cauliflower;potato
+bean|bean|feijão, grão|“Bean” é o grão: serve para feijão, café e soja.|coffee beans;soy milk;tofu
+meat|meat|carne|O nome do animal muda no prato: cow vira beef, pig vira pork.|beef;pork;steak;ham;hamburger;fried chicken
+chicken|chicken|frango, galinha|A mesma palavra serve para o animal e para a carne.|chicken;egg;fried chicken;chicken wings;rooster
+flour|flour|farinha|Soa igual a “flower”, flor.|flour;bread;noodles;hamburger
+hand|hand|mão|“Hand” aparece em handbag, handmade e handshake.|handbag;gloves;watch;backpack;wallet
+shoe|shoe|sapato|Quase sempre no plural. Um par é “a pair of shoes”.|shoes;sneakers;high heels;sandals;slippers;rain boots
+color|color|cor|A cor vem antes da coisa: “a red car”, nunca “a car red”.|red;yellow;blue;green;black;white
+animal|animal|animal|Em inglês a força é na primeira sílaba: A-ni-mal.|rooster;cow;zebra;hippo

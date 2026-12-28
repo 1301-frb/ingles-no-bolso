@@ -1,0 +1,377 @@
+# "@" abre uma situação: id|português|inglês|contexto
+# "#n" abre um passo. ">" é a outra pessoa: inglês|português. "-" é uma resposta: inglês|português|próximo passo.
+# "x" é uma resposta que não serve: inglês|português|motivo. Passo sem resposta termina a conversa.
+@imigracao|Imigração no aeroporto|Immigration|Você acabou de pousar e chegou ao guichê da imigração.
+#1
+> Good morning. Can I see your passport, please?|Bom dia. Posso ver seu passaporte, por favor?
+- Good morning. Here you are.|Bom dia. Aqui está.|2
+- Sure. Here it is.|Claro. Aqui está.|2
+x I'm fine, thanks. And you?|Estou bem, obrigado(a). E você?|O agente pediu o passaporte, não perguntou como você está.
+#2
+> What's the purpose of your trip?|Qual é o motivo da viagem?
+- I'm here on vacation.|Estou aqui de férias.|3
+- I'm here on business.|Estou aqui a trabalho.|4
+x I'm staying for ten days.|Vou ficar dez dias.|Isso diz quanto tempo você fica. Ele quer saber o motivo.
+#3
+> How long are you staying?|Quanto tempo vai ficar?
+- I'm staying for ten days.|Vou ficar dez dias.|5
+- Two weeks.|Duas semanas.|5
+x In a hotel.|Em um hotel.|“How long” pergunta quanto tempo, não onde.
+#4
+> What kind of business?|Que tipo de trabalho?
+- I have meetings with a client.|Tenho reuniões com um cliente.|3
+- I'm going to a conference.|Vou a uma conferência.|3
+#5
+> Where are you staying?|Onde vai ficar?
+- At a hotel downtown.|Em um hotel no centro.|6
+- With a friend.|Com um amigo.|6
+x On Monday.|Na segunda-feira.|“Where” pergunta onde. “When” é que pergunta quando.
+#6
+> All right. Enjoy your stay!|Certo. Aproveite a estadia!
+- Thank you very much!|Muito obrigado(a)!|7
+- Thanks. Have a good day.|Obrigado(a). Tenha um bom dia.|7
+#7
+> You're welcome. Next, please!|De nada. Próximo, por favor!
+@hotel|Hotel|Hotel|Você chegou à recepção com a mala.
+#1
+> Welcome! How can I help you?|Bem-vindo! Como posso ajudar?
+- I have a reservation.|Tenho uma reserva.|2
+- Do you have any rooms available?|Tem quartos disponíveis?|3
+x I'm just looking, thanks.|Só estou olhando, obrigado(a).|Essa frase serve em lojas. Na recepção, diga o que precisa.
+#2
+> What name is it under?|Está em nome de quem?
+- It's under Silva.|Está em nome de Silva.|4
+- My last name is Silva.|Meu sobrenome é Silva.|4
+#3
+> Yes, we do. For how many nights?|Temos, sim. Para quantas noites?
+- For three nights, please.|Para três noites, por favor.|4
+- Just one night.|Só uma noite.|4
+x For two people.|Para duas pessoas.|Ela perguntou quantas noites, não quantas pessoas.
+#4
+> Can I have your ID and a credit card?|Pode me dar um documento e um cartão de crédito?
+- Sure, here you are.|Claro, aqui está.|5
+- Can I use my passport?|Posso usar meu passaporte?|5
+#5
+> Perfect. Here is your key. Room 305.|Perfeito. Aqui está sua chave. Quarto 305.
+- Is breakfast included?|O café da manhã está incluído?|6
+- What's the Wi-Fi password?|Qual é a senha do Wi-Fi?|7
+#6
+> Yes, from seven to ten.|Sim, das sete às dez.
+- Great. Where is the elevator?|Ótimo. Onde fica o elevador?|8
+- Thank you for your help.|Obrigado(a) pela ajuda.|8
+#7
+> It's on the card with your key.|Está no cartão junto com a chave.
+- Great. Where is the elevator?|Ótimo. Onde fica o elevador?|8
+- Thank you for your help.|Obrigado(a) pela ajuda.|8
+#8
+> The elevator is on your left. Enjoy your stay!|O elevador fica à sua esquerda. Aproveite a estadia!
+@restaurante|Restaurante|Restaurant|Você entra em um restaurante na hora do jantar.
+#1
+> Good evening. How many people?|Boa noite. Quantas pessoas?
+- A table for two, please.|Mesa para dois, por favor.|2
+- Just me.|Só eu.|2
+x At eight o'clock.|Às oito horas.|Ele perguntou quantas pessoas, não a hora.
+#2
+> This way, please. Can I get you something to drink?|Por aqui, por favor. Querem beber alguma coisa?
+- A glass of water, please.|Um copo de água, por favor.|3
+- What juices do you have?|Que sucos vocês têm?|4
+#3
+> Of course. Are you ready to order?|Claro. Já querem pedir?
+- I'll have the chicken.|Vou querer o frango.|5
+- What do you recommend?|O que você recomenda?|6
+x I'm full.|Estou satisfeito(a).|Isso você diz no fim, quando não quer comer mais.
+#4
+> Orange, apple and mango.|Laranja, maçã e manga.
+- Mango, please.|Manga, por favor.|3
+- An orange juice, please.|Um suco de laranja, por favor.|3
+#5
+> Good choice. Fries or salad?|Boa escolha. Batata frita ou salada?
+- Salad, please.|Salada, por favor.|7
+- Fries, please.|Batata frita, por favor.|7
+#6
+> The steak is very popular.|O bife é muito pedido.
+- Sounds good. I'll have the steak.|Parece bom. Vou querer o bife.|8
+- I don't eat meat. I'll have the pasta.|Não como carne. Vou querer a massa.|7
+#7
+> Is everything okay with your food?|Está tudo bem com a comida?
+- It's delicious!|Está delicioso!|9
+- Yes, but could I have some salt?|Sim, mas pode me trazer sal?|9
+#8
+> How would you like your steak?|Como quer o seu bife?
+- Medium, please.|Ao ponto, por favor.|7
+- Well done, please.|Bem passado, por favor.|7
+x Very well, thank you.|Muito bem, obrigado(a).|“How would you like” pergunta o ponto da carne: rare, medium ou well done.
+#9
+> Wonderful. Anything else?|Que bom. Mais alguma coisa?
+- Can I have the check, please?|A conta, por favor.|10
+- No, thank you. Just the check.|Não, obrigado(a). Só a conta.|10
+#10
+> Here you go. Have a great night!|Aqui está. Tenha uma ótima noite!
+@cafeteria|Cafeteria|Coffee shop|Fila rápida: o atendente fala depressa.
+#1
+> Hi there! What can I get for you?|Oi! O que vai querer?
+- I'd like a coffee, please.|Eu queria um café, por favor.|2
+- Can I get an iced coffee?|Pode me ver um café gelado?|2
+x Here you go.|Aqui está.|“Here you go” se diz ao entregar algo.
+#2
+> What size? Small, medium or large?|Que tamanho? Pequeno, médio ou grande?
+- Medium, please.|Médio, por favor.|3
+- A large one, please.|Um grande, por favor.|3
+#3
+> Milk or sugar?|Leite ou açúcar?
+- Just a little milk.|Só um pouco de leite.|4
+- No, thanks. Black is fine.|Não, obrigado(a). Puro está bom.|4
+#4
+> For here or to go?|Para tomar aqui ou levar?
+- To go, please.|Para viagem, por favor.|5
+- For here, please.|Para tomar aqui, por favor.|5
+x To the airport.|Para o aeroporto.|“To go” é para viagem. Ele não perguntou aonde você vai.
+#5
+> Can I have your name?|Qual é o seu nome?
+- It's Ana. A, N, A.|É Ana. A, N, A.|6
+- My name is Ana.|Meu nome é Ana.|6
+#6
+> That's four fifty. Cash or card?|São quatro e cinquenta. Dinheiro ou cartão?
+- Card, please.|Cartão, por favor.|7
+- Cash. Keep the change.|Dinheiro. Pode ficar com o troco.|7
+#7
+> Thanks! Your coffee will be ready in a minute.|Obrigado! Seu café fica pronto em um minuto.
+@loja|Loja de roupas|Clothing store|Você quer comprar uma jaqueta.
+#1
+> Hi! Are you looking for anything in particular?|Oi! Procura algo em especial?
+- I'm looking for a jacket.|Estou procurando uma jaqueta.|3
+- I'm just looking, thanks.|Só estou olhando, obrigado(a).|2
+#2
+> No problem. Let me know if you need help.|Sem problema. Me avise se precisar de ajuda.
+- Actually, do you have any jackets?|Na verdade, vocês têm jaquetas?|3
+- Thanks. How much is this jacket?|Obrigado(a). Quanto custa esta jaqueta?|4
+#3
+> Sure, they're over here. What size are you?|Claro, ficam aqui. Qual é o seu tamanho?
+- I'm a medium.|Uso M.|5
+- I'm not sure. Can I try it on?|Não tenho certeza. Posso experimentar?|5
+x I'm thirty years old.|Tenho trinta anos.|“What size” pergunta o tamanho, não a idade.
+#4
+> It's sixty dollars, but it's on sale today.|Custa sessenta dólares, mas está em promoção hoje.
+- Great! Can I try it on?|Ótimo! Posso experimentar?|5
+- It's too expensive.|Está caro demais.|7
+#5
+> The fitting rooms are on the right. How does it fit?|Os provadores ficam à direita. Como ficou?
+- It's a little tight.|Está um pouco apertada.|6
+- It fits perfectly. I'll take it.|Serviu perfeitamente. Vou levar.|8
+#6
+> Let me get you a bigger size.|Vou buscar um tamanho maior.
+- Thank you. This one is better.|Obrigado(a). Esta é melhor.|8
+- Do you have this in black?|Tem esta em preto?|8
+#7
+> I can give you ten percent off.|Posso dar dez por cento de desconto.
+- Okay, I'll take it.|Está bem, vou levar.|8
+- Thanks, but I'll think about it.|Obrigado(a), mas vou pensar.|9
+#8
+> Great choice! Would you like a bag?|Ótima escolha! Quer uma sacola?
+- Yes, please.|Sim, por favor.|9
+- No, thank you.|Não, obrigado(a).|9
+x I don't agree.|Não concordo.|Ela só ofereceu uma sacola.
+#9
+> Thanks for coming. Have a nice day!|Obrigada pela visita. Tenha um bom dia!
+@direcao|Pedir direção|Asking for directions|Você para alguém na rua.
+#1
+> Hi. Are you lost?|Oi. Está perdido?
+- Yes. How do I get to the museum?|Sim. Como chego ao museu?|2
+- Excuse me, where is the subway station?|Com licença, onde fica a estação de metrô?|3
+x No worries.|Tranquilo.|Assim você perde a ajuda! Diga aonde quer ir.
+#2
+> Go straight ahead and turn left at the bank.|Siga em frente e vire à esquerda no banco.
+- Turn left at the bank. Got it.|Esquerda no banco. Entendi.|4
+- Sorry, could you repeat that?|Desculpe, pode repetir?|5
+#3
+> It's two blocks from here, next to the park.|Fica a duas quadras daqui, ao lado do parque.
+- Is it on the right or on the left?|Fica à direita ou à esquerda?|5
+- Can you show me on the map?|Pode me mostrar no mapa?|4
+#4
+> Exactly. You can't miss it.|Isso mesmo. Não tem como errar.
+- How long does it take?|Quanto tempo leva?|6
+- Is it far from here?|É longe daqui?|6
+#5
+> Sure. It's on the left, across from the park.|Claro. Fica à esquerda, em frente ao parque.
+- How long does it take?|Quanto tempo leva?|6
+- I got it now. Thanks!|Agora entendi. Obrigado(a)!|7
+#6
+> About five minutes on foot.|Uns cinco minutos a pé.
+- Perfect. Thank you so much!|Perfeito. Muito obrigado(a)!|7
+- That's close. Thanks!|É perto. Obrigado(a)!|7
+x I need new shoes.|Preciso de sapatos novos.|“On foot” é a pé. Ela só disse que dá para ir andando.
+#7
+> You're welcome. Take care!|De nada. Se cuida!
+@farmacia|Farmácia|Pharmacy|Você não está bem e entrou na farmácia.
+#1
+> Hello. What seems to be the problem?|Olá. O que está sentindo?
+- I have a headache.|Estou com dor de cabeça.|2
+- I have a sore throat.|Estou com dor de garganta.|2
+x No problem.|Sem problema.|Ela perguntou o que você está sentindo.
+#2
+> How long have you had it?|Há quanto tempo está assim?
+- Since yesterday.|Desde ontem.|3
+- For three days.|Há três dias.|3
+x I'm thirty years old.|Tenho trinta anos.|“How long” pergunta há quanto tempo, não a idade.
+#3
+> Do you have a fever?|Está com febre?
+- Yes, a little.|Sim, um pouco.|4
+- I don't think so.|Acho que não.|4
+#4
+> Are you allergic to any medicine?|Tem alergia a algum remédio?
+- Yes, to aspirin.|Sim, a aspirina.|5
+- Not that I know of.|Que eu saiba, não.|5
+#5
+> Take one of these every eight hours, after a meal.|Tome um destes a cada oito horas, depois de comer.
+- Every eight hours. Got it.|A cada oito horas. Entendi.|6
+- Can I take it with coffee?|Posso tomar com café?|7
+#6
+> If you don't feel better, see a doctor.|Se não melhorar, procure um médico.
+- I will. Thank you.|Pode deixar. Obrigado(a).|8
+- Is there a hospital near here?|Tem um hospital aqui perto?|9
+#7
+> Water is better. And get some rest.|Com água é melhor. E descanse.
+- I will. Thank you.|Pode deixar. Obrigado(a).|8
+- Okay. How much is it?|Está bem. Quanto custa?|10
+#8
+> I hope you feel better soon!|Melhoras!
+#9
+> Yes, on the next corner. Feel better soon!|Sim, na próxima esquina. Melhoras!
+#10
+> It's nine dollars. Feel better soon!|São nove dólares. Melhoras!
+@entrevista|Entrevista de emprego|Job interview|A entrevista por vídeo vai começar.
+#1
+> Hi, nice to meet you. Can you hear me?|Oi, prazer em conhecer você. Está me ouvindo?
+- Nice to meet you too. Yes, I can hear you.|O prazer é meu. Sim, ouço bem.|2
+- Sorry, you're breaking up a little.|Desculpe, sua voz está falhando um pouco.|1b
+#1b
+> Is it better now?|Melhorou agora?
+- Yes, much better. Thank you.|Sim, muito melhor. Obrigado(a).|2
+- Yes, now I can hear you.|Sim, agora estou ouvindo.|2
+#2
+> Great. Tell me about yourself.|Ótimo. Fale um pouco sobre você.
+- I'm an engineer and I work in sales.|Sou engenheiro(a) e trabalho com vendas.|3
+- I have five years of experience in this area.|Tenho cinco anos de experiência nesta área.|3
+x I am fine, and you?|Estou bem, e você?|“Tell me about yourself” pede um resumo da sua carreira.
+#3
+> Why do you want to work here?|Por que você quer trabalhar aqui?
+- I want to learn and grow.|Quero aprender e crescer.|4
+- I like your products and your team.|Gosto dos produtos e da equipe de vocês.|4
+#4
+> What is your biggest strength?|Qual é o seu ponto mais forte?
+- I learn fast.|Aprendo rápido.|5
+- I'm good at solving problems.|Sou bom em resolver problemas.|5
+x I can lift fifty kilos.|Consigo levantar cinquenta quilos.|“Strength” aqui é qualidade profissional, não força física.
+#5
+> When can you start?|Quando você pode começar?
+- I can start next month.|Posso começar no mês que vem.|6
+- Right away.|Imediatamente.|6
+#6
+> Do you have any questions for me?|Você tem alguma pergunta para mim?
+- Yes. What's the next step?|Sim. Qual é a próxima etapa?|7
+- What is the team like?|Como é a equipe?|8
+#7
+> We'll contact you by Friday.|Entraremos em contato até sexta.
+- Thank you for your time.|Obrigado(a) pelo seu tempo.|9
+- I look forward to hearing from you.|Aguardo seu retorno.|9
+#8
+> They're friendly and very professional.|São simpáticos e muito profissionais.
+- That sounds great!|Parece ótimo!|7
+- Good to know. What's the next step?|Bom saber. Qual é a próxima etapa?|7
+#9
+> It was great talking to you. Goodbye!|Foi ótimo conversar com você. Até logo!
+@reuniao|Reunião por vídeo|Video call|A reunião com a equipe começou e você tem um relatório para mostrar.
+#1
+> Hi, everyone. Can we start?|Oi, pessoal. Podemos começar?
+- Yes, I'm ready.|Sim, estou pronto(a).|2
+- Just a moment, please.|Só um momento, por favor.|2
+#2
+> Can you share your screen?|Pode compartilhar sua tela?
+- Sure. Can you see it?|Claro. Estão vendo?|3
+- Sorry, it's not working.|Desculpe, não está funcionando.|4
+x No, thank you.|Não, obrigado(a).|Ela pediu que você mostre a tela. “No, thank you” recusa uma oferta.
+#3
+> Yes, we can see it. How are the sales?|Sim, estamos vendo. Como estão as vendas?
+- Sales went up this month.|As vendas subiram este mês.|5
+- Sales went down a little.|As vendas caíram um pouco.|6
+#4
+> No problem. Can you send it by email?|Sem problema. Pode mandar por e-mail?
+- Yes, I'll send it now.|Sim, mando agora.|3b
+- Of course. Give me five minutes.|Claro. Me dê cinco minutos.|3b
+#3b
+> Thanks. So, how are the sales?|Obrigada. Então, como estão as vendas?
+- Sales went up this month.|As vendas subiram este mês.|5
+- Sales went down a little.|As vendas caíram um pouco.|6
+#5
+> That's great news! What's the next step?|Que ótima notícia! Qual é o próximo passo?
+- We need to talk to the client.|Precisamos falar com o cliente.|7
+- Let me check and get back to you.|Deixe eu verificar e já te respondo.|7
+#6
+> I see. What can we do about it?|Entendi. O que podemos fazer?
+- We need to talk to the client.|Precisamos falar com o cliente.|7
+- I have an idea.|Tenho uma ideia.|7
+x I can see it too.|Também consigo ver.|“I see” aqui é “entendi”. Ela quer uma solução.
+#7
+> Good. Can you finish it by Thursday?|Bom. Consegue terminar até quinta?
+- Yes, no problem.|Sim, sem problema.|8
+- I need one more day.|Preciso de mais um dia.|8
+#8
+> That works for me. Thanks, everyone!|Para mim está bom. Obrigada, pessoal!
+@amizade|Fazer amizade|Making friends|Alguém puxa conversa com você em uma festa.
+#1
+> Hey! I don't think we've met. I'm Mike.|Oi! Acho que não nos conhecemos. Sou o Mike.
+- Hi, Mike. Nice to meet you. I'm Ana.|Oi, Mike. Prazer. Sou a Ana.|2
+- Nice to meet you. My name is Ana.|Prazer. Meu nome é Ana.|2
+x Goodbye, Mike.|Tchau, Mike.|A conversa mal começou! Apresente-se.
+#2
+> Nice to meet you too! Where are you from?|O prazer é meu! De onde você é?
+- I'm from Brazil.|Sou do Brasil.|3
+- I'm Brazilian. And you?|Sou brasileiro(a). E você?|3
+#3
+> Cool! I'd love to visit Brazil. What do you do?|Legal! Adoraria conhecer o Brasil. O que você faz?
+- I'm an engineer.|Sou engenheiro(a).|4
+- I'm a student.|Sou estudante.|4
+x I'm dancing.|Estou dançando.|“What do you do?” pergunta sua profissão, não o que você faz agora.
+#4
+> Nice! And what do you do for fun?|Que bom! E o que faz para se divertir?
+- I like music and movies.|Gosto de música e filmes.|5
+- I play soccer on weekends.|Jogo futebol nos fins de semana.|5
+#5
+> Me too! Do you wanna grab a coffee sometime?|Eu também! Quer tomar um café qualquer dia?
+- Sure, that sounds great!|Claro, parece ótimo!|6
+- I'd love to, but I'm busy this week.|Adoraria, mas estou ocupado(a) esta semana.|7
+#6
+> Awesome! What's your number?|Demais! Qual é o seu número?
+- Let me write it down for you.|Deixe eu anotar para você.|8
+- Can I have yours?|Pode me dar o seu?|8
+#7
+> No worries. Maybe next week?|Tranquilo. Talvez semana que vem?
+- Next week is perfect.|Semana que vem é perfeito.|8
+- Yes, let's keep in touch.|Sim, vamos manter contato.|8
+#8
+> Great. See you soon!|Ótimo. Até breve!
+@emergencia|Emergência|Emergency|Você ligou para o 911, o número de emergência dos Estados Unidos.
+#1
+> 911. What's your emergency?|911. Qual é a emergência?
+- My friend fell. We need an ambulance.|Meu amigo caiu. Precisamos de uma ambulância.|2
+- There was a car accident.|Houve um acidente de carro.|2
+x I'd like a coffee, please.|Eu queria um café, por favor.|Diga logo o que aconteceu.
+#2
+> Okay, stay calm. Where are you?|Certo, fique calmo. Onde você está?
+- We're on Main Street, next to the bank.|Estamos na rua Main, ao lado do banco.|3
+- I don't know. I can see a big park.|Não sei. Vejo um parque grande.|3
+#3
+> Is anyone hurt?|Alguém está ferido?
+- Yes, he can't move his leg.|Sim, ele não consegue mexer a perna.|4
+- Yes, a woman hit her head.|Sim, uma mulher bateu a cabeça.|4
+#4
+> Is the person breathing?|A pessoa está respirando?
+- Yes, and talking.|Sim, e falando.|5
+- Yes, but slowly.|Sim, mas devagar.|5
+x Yes, he is Brazilian.|Sim, ele é brasileiro.|“Breathing” é respirando. Ela precisa saber como a pessoa está.
+#5
+> Help is on the way. Don't move them.|A ajuda está a caminho. Não mexa na pessoa.
+- Okay. How long will it take?|Está bem. Quanto tempo vai levar?|6
+- Okay. Please hurry!|Está bem. Venham rápido, por favor!|6
+#6
+> About five minutes. Stay on the line with me.|Uns cinco minutos. Fique na linha comigo.

@@ -1,0 +1,104 @@
+# "@": id|título|explicação. Pares: palavra|português|palavra|português. Listas: "- palavra|português|nota".
+@i|ship ou sheep|O “i” de ship é curto e frouxo, quase um “ê”. O de sheep é longo, com a boca em sorriso.
+ship|navio|sheep|ovelha
+live|morar|leave|sair
+sit|sentar|seat|assento
+fill|encher|feel|sentir
+bit|pedacinho|beat|bater
+chip|lasca|cheap|barato
+@ae|bed ou bad|Em bad, abra mais a boca e puxe os cantos dos lábios. Em bed, é o “é” normal.
+bed|cama|bad|ruim
+men|homens|man|homem
+pen|caneta|pan|panela
+said|disse|sad|triste
+send|mandar|sand|areia
+head|cabeça|had|teve
+@th|think ou sink|Ponha a ponta da língua entre os dentes e sopre. Sem isso, think vira sink (pia), tink ou fink.
+think|pensar|sink|pia
+three|três|tree|árvore
+thank|agradecer|tank|tanque
+mouth|boca|mouse|rato
+thin|magro|tin|lata
+three|três|free|livre
+@dh|they ou day|É a mesma posição do “th”, agora com voz, como um “d” com a língua entre os dentes.
+they|eles|day|dia
+then|então|den|toca, covil
+those|aqueles|doze|cochilar
+though|embora|dough|massa
+@h|hat ou rat|O “h” é um sopro, como o “rr” de carro. O “r” é caipira: a língua se enrola e não toca em nada.
+hat|chapéu|rat|rato
+head|cabeça|red|vermelho
+hair|cabelo|rare|raro
+hope|esperança|rope|corda
+high|alto|rye|centeio
+@mudoh|eat ou heat|Se esquecer o sopro do “h”, a palavra muda.
+eat|comer|heat|calor
+and|e|hand|mão
+air|ar|hair|cabelo
+old|velho|hold|segurar
+@final|Feche a boca no fim|Brasileiros costumam pôr um “i” no fim: “bóki”, “bígui”. A palavra termina na consoante, seca.
+- book|livro|Não é “búki”.
+- big|grande|Não é “bígui”.
+- Facebook|Facebook|Não é “feicibúqui”.
+- stop|parar|Não comece com “i”: é “stop”, não “istóp”.
+- school|escola|Comece direto no “s”.
+- and|e|
+- fast|rápido|
+- month|mês|Termina com a língua entre os dentes.
+@mn|some ou sun|No “m” os lábios se fecham. No “n” a língua toca o céu da boca. Não deixe o som sair só pelo nariz.
+some|algum|sun|sol
+ram|carneiro|ran|correu
+them|eles|then|então
+same|mesmo|sane|são
+@ng|sin ou sing|O “ng” fica no fundo da garganta e o “g” não se solta.
+sin|pecado|sing|cantar
+thin|magro|thing|coisa
+ran|correu|rang|tocou
+win|ganhar|wing|asa
+@u|full ou fool|O “u” de full é curto e frouxo. O de fool é longo, com os lábios em bico.
+full|cheio|fool|bobo
+pull|puxar|pool|piscina
+look|olhar|Luke|Lucas
+@ch|chip ou ship|“Ch” é “tch”, como em tchau. “Sh” é o “x” de xícara.
+chip|lasca|ship|navio
+chair|cadeira|share|compartilhar
+watch|relógio|wash|lavar
+cheap|barato|sheep|ovelha
+@t|O “t” não vira “tchi”|Em tip, a língua bate seca. Se soar “tchip”, vira chip.
+tip|gorjeta|chip|lasca
+tease|provocar|cheese|queijo
+test|teste|chest|peito
+@z|O “s” que vira “z”|No fim da palavra, o “z” vibra a garganta. O “s” é só ar.
+price|preço|prize|prêmio
+ice|gelo|eyes|olhos
+place|lugar|plays|joga
+loose|solto|lose|perder
+@o|low ou law|Em low, o “ou” fecha em bico. Em law, é um “ó” aberto.
+low|baixo|law|lei
+boat|barco|bought|comprou
+coat|casaco|caught|pegou
+@acento|A força muda tudo|Em inglês, uma sílaba é forte e as outras quase somem. Por aqui, ela aparece em MAIÚSCULAS.
+thirteen|treze|thirty|trinta
+fourteen|quatorze|forty|quarenta
+fifteen|quinze|fifty|cinquenta
+sixteen|dezesseis|sixty|sessenta
+@ed|Os três sons de -ed|O “-ed” do passado quase nunca é “éd”. Depois de som mudo é “t”, depois de som com voz é “d”, e só depois de t ou d vira “id”.
+- worked|trabalhou|Som de “t”: uma sílaba.
+- watched|assistiu|Som de “t”.
+- stopped|parou|Som de “t”.
+- called|ligou|Som de “d”: uma sílaba.
+- played|jogou|Som de “d”.
+- lived|morou|Som de “d”.
+- wanted|quis|Som de “id”: duas sílabas.
+- needed|precisou|Som de “id”.
+@mudas|Letras mudas|Muitas letras estão lá só para a escrita.
+- know|saber|“k” mudo.
+- write|escrever|“w” mudo.
+- walk|andar|“l” mudo.
+- hour|hora|“h” mudo.
+- listen|ouvir|“t” mudo.
+- Wednesday|quarta-feira|O primeiro “d” é mudo.
+- receipt|recibo|“p” mudo.
+- island|ilha|“s” mudo.
+- comfortable|confortável|Só três sílabas.
+- climb|escalar|“b” mudo.

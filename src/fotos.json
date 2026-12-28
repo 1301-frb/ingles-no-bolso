@@ -1,0 +1,737 @@
+{
+ "train": {
+  "arquivo": "b36d49859827948b.webp",
+  "autor": "nhayashida",
+  "titulo": "DSC00006",
+  "origem": "https://www.flickr.com/photos/nhayashida/287882883",
+  "licenca": "CC BY 2.0"
+ },
+ "car": {
+  "arquivo": "96f4ba862a6158a1.webp",
+  "autor": "Dimitar Chilov",
+  "titulo": "Opel Cascada",
+  "origem": "https://www.flickr.com/photos/123798245@N06/18896795179",
+  "licenca": "CC BY 2.0"
+ },
+ "taxi": {
+  "arquivo": "904afafe49ad954c.webp",
+  "autor": "Krystal T",
+  "titulo": "DSC_0216",
+  "origem": "https://www.flickr.com/photos/krystalt/7994994877",
+  "licenca": "CC BY 2.0"
+ },
+ "bus": {
+  "arquivo": "d54601527bb3c2c4.webp",
+  "autor": "Terry Whalebone",
+  "titulo": "Designline Olymbus in Newcastle",
+  "origem": "https://www.flickr.com/photos/terry_wha/2401188531",
+  "licenca": "CC BY 2.0"
+ },
+ "bicycle": {
+  "arquivo": "d88472febc8e49ce.webp",
+  "autor": "Moritz Barcelona",
+  "titulo": "Brompton by Moritz",
+  "origem": "https://www.flickr.com/photos/moritzbarcelona/9501606008",
+  "licenca": "CC BY 2.0"
+ },
+ "airplane": {
+  "arquivo": "bf100b30b3c44636.webp",
+  "autor": "Smabs Sputzer",
+  "titulo": "Coming Into Land",
+  "origem": "https://www.flickr.com/photos/10413717@N08/20829736743",
+  "licenca": "CC BY 2.0"
+ },
+ "airport": {
+  "arquivo": "b60d9b7c3b8e7f5c.webp",
+  "autor": "George Parrilla",
+  "titulo": "Iloilo Airport",
+  "origem": "https://www.flickr.com/photos/georgeparrilla/2884802030",
+  "licenca": "CC BY 2.0"
+ },
+ "cell phone": {
+  "arquivo": "821ef4fb4ecc71cf.webp",
+  "autor": "Enrique Dans",
+  "titulo": "BlackBerry Z10",
+  "origem": "https://www.flickr.com/photos/edans/8430496082",
+  "licenca": "CC BY 2.0"
+ },
+ "camera": {
+  "arquivo": "4ef6c5ee6a8d6864.webp",
+  "autor": "terrencechin",
+  "titulo": "Nikon AF-S DX 17-55mm f/2.8G IF-ED",
+  "origem": "https://www.flickr.com/photos/terrencechin/3266032446",
+  "licenca": "CC BY 2.0"
+ },
+ "earphones": {
+  "arquivo": "f69353547a79cac3.webp",
+  "autor": "Aidan",
+  "titulo": "Samsung Bluetooth Stereo headset",
+  "origem": "https://www.flickr.com/photos/aidanwojtas/3827932797",
+  "licenca": "CC BY 2.0"
+ },
+ "washing machine": {
+  "arquivo": "32ad9a324aeedcef.webp",
+  "autor": "andreas_fischler",
+  "titulo": "Waschmaschine mit Lochkarten-Steuerung",
+  "origem": "https://www.flickr.com/photos/fischler/1559345847",
+  "licenca": "CC BY 2.0"
+ },
+ "driver": {
+  "arquivo": "5f1710f208e121bf.webp",
+  "autor": "Harry Heng",
+  "titulo": "03022007362",
+  "origem": "https://www.flickr.com/photos/harry525/411484269",
+  "licenca": "CC BY 2.0"
+ },
+ "mineral water": {
+  "arquivo": "6f14ec453234b66f.webp",
+  "autor": "PUMP AID",
+  "titulo": "Plastic bottle",
+  "origem": "https://www.flickr.com/photos/worldwaterday/8534578744",
+  "licenca": "CC BY 2.0"
+ },
+ "hot water": {
+  "arquivo": "06f62b0d01414fb5.webp",
+  "autor": "Perry Goh",
+  "titulo": "4.boil water",
+  "origem": "https://www.flickr.com/photos/perrygoh/11186838955",
+  "licenca": "CC BY 2.0"
+ },
+ "ice water": {
+  "arquivo": "7f212e5a4d381dcd.webp",
+  "autor": "Maxime MARAIS",
+  "titulo": "Verre d'eau gazeuse",
+  "origem": "https://www.flickr.com/photos/maxlemans/3492604798",
+  "licenca": "CC BY 2.0"
+ },
+ "fruit": {
+  "arquivo": "0415b6a36f3381ed.webp",
+  "autor": "Matteo X",
+  "titulo": "Viktuellenmarkt - Munich",
+  "origem": "https://www.flickr.com/photos/49873808@N00/2095768709",
+  "licenca": "CC BY 2.0"
+ },
+ "shop": {
+  "arquivo": "687839f08e2eaac7.webp",
+  "autor": "CBE Ventoux",
+  "titulo": "centre-ville (CARPENTRAS;FR84)",
+  "origem": "https://www.flickr.com/photos/cbeventoux/16890798026",
+  "licenca": "CC BY 2.0"
+ },
+ "hotel": {
+  "arquivo": "81fbd892908aa293.webp",
+  "autor": "John O&#x27;Nolan",
+  "titulo": "BlogTripF1 Day 3",
+  "origem": "https://www.flickr.com/photos/johnonolan/4735712457",
+  "licenca": "CC BY 2.0"
+ },
+ "bookstore": {
+  "arquivo": "bb10f3e84b54bfc7.webp",
+  "autor": "Olga Berrios",
+  "titulo": "Librería Desnivel de Madrid",
+  "origem": "https://www.flickr.com/photos/ofernandezberrios/7899374124",
+  "licenca": "CC BY 2.0"
+ },
+ "flower shop": {
+  "arquivo": "cc0c7df620b92eff.webp",
+  "autor": "satanoid",
+  "titulo": "DSC03681",
+  "origem": "https://www.flickr.com/photos/satanoid/130618338",
+  "licenca": "CC BY 2.0"
+ },
+ "pharmacy": {
+  "arquivo": "cde903c976f2975f.webp",
+  "autor": "Prefeitura Municipal Itanhaém",
+  "titulo": "Medicamentos gratuitos nas unidades de saúde",
+  "origem": "https://www.flickr.com/photos/governomunicipaldeitanhaem/8076689260",
+  "licenca": "CC BY 2.0"
+ },
+ "convenience store": {
+  "arquivo": "93cc30e919f2ed47.webp",
+  "autor": "Eric Bréchemier",
+  "titulo": "Tokyo Shop",
+  "origem": "https://www.flickr.com/photos/eric_brechemier/3108754140",
+  "licenca": "CC BY 2.0"
+ },
+ "phone": {
+  "arquivo": "66840604618b8b56.webp",
+  "autor": "Manuel Iglesias",
+  "titulo": "Avaya phone",
+  "origem": "https://www.flickr.com/photos/michperu/3240981194",
+  "licenca": "CC BY 2.0"
+ },
+ "computer": {
+  "arquivo": "2b73260fcddd14d9.webp",
+  "autor": "inboundpass",
+  "titulo": "Samsung NF210",
+  "origem": "https://www.flickr.com/photos/inboundpass/5147875905",
+  "licenca": "CC BY 2.0"
+ },
+ "movie": {
+  "arquivo": "2faa47ab8c78175d.webp",
+  "autor": "Timothy Tolle",
+  "titulo": "The Screen",
+  "origem": "https://www.flickr.com/photos/angstdei/573884646",
+  "licenca": "CC BY 2.0"
+ },
+ "television": {
+  "arquivo": "84a1048891bb636c.webp",
+  "autor": "Steve Nagata",
+  "titulo": "Japanese TV",
+  "origem": "https://www.flickr.com/photos/stevenagata/3914072741",
+  "licenca": "CC BY 2.0"
+ },
+ "elevator": {
+  "arquivo": "c4fd3a4c10a63e01.webp",
+  "autor": "TheChanel",
+  "titulo": "elevator 2",
+  "origem": "https://www.flickr.com/photos/thechanel/249417485",
+  "licenca": "CC BY 2.0"
+ },
+ "charger": {
+  "arquivo": "1c68b68d116f4659.webp",
+  "autor": "Emilian Robert Vicol",
+  "titulo": "Universal-USB-Charger_5V-DC-1000mA__IMG_3492",
+  "origem": "https://www.flickr.com/photos/free-stock/8425195809",
+  "licenca": "CC BY 2.0"
+ },
+ "battery": {
+  "arquivo": "b0df845d2d8a9a4a.webp",
+  "autor": "Demion",
+  "titulo": "...and runs and runs and....",
+  "origem": "https://www.flickr.com/photos/7989285@N07/2184022784",
+  "licenca": "CC BY 2.0"
+ },
+ "beef": {
+  "arquivo": "45c7b17f2ababd78.webp",
+  "autor": "Gloria Cabada-Leman",
+  "titulo": "Grilled grass-fed ribeye steak",
+  "origem": "https://www.flickr.com/photos/67238971@N04/6893013551",
+  "licenca": "CC BY 2.0"
+ },
+ "pork": {
+  "arquivo": "ef153c5ff9c694cd.webp",
+  "autor": "D11xzj",
+  "titulo": "红烧肉",
+  "origem": "https://www.flickr.com/photos/76958594@N04/7495785630",
+  "licenca": "CC BY 2.0"
+ },
+ "chicken": {
+  "arquivo": "5ef8b8beab6e1174.webp",
+  "autor": "Daniel Hanson",
+  "titulo": "Dino Wings (unsauced)",
+  "origem": "https://www.flickr.com/photos/marntzu/8517954244",
+  "licenca": "CC BY 2.0"
+ },
+ "bread": {
+  "arquivo": "873b37509854d37f.webp",
+  "autor": "Denis Miroshin",
+  "titulo": "первый хлеб",
+  "origem": "https://www.flickr.com/photos/znids/5494326278",
+  "licenca": "CC BY 2.0"
+ },
+ "hamburger": {
+  "arquivo": "3f3a69141e70f9ce.webp",
+  "autor": "senov",
+  "titulo": "3 Dec 2009",
+  "origem": "https://www.flickr.com/photos/busbong/4155106258",
+  "licenca": "CC BY 2.0"
+ },
+ "wallet": {
+  "arquivo": "f5a4928046255049.webp",
+  "autor": "Queen Bee",
+  "titulo": "GUCCI MENS WALLET BLACK LEATHER &quot;G&quot; 252080",
+  "origem": "https://www.flickr.com/photos/queenbeebh/6495886121",
+  "licenca": "CC BY 2.0"
+ },
+ "backpack": {
+  "arquivo": "1c6cef0118791af9.webp",
+  "autor": "Luis Pérez",
+  "titulo": "Chocó, mañana les caigo!",
+  "origem": "https://www.flickr.com/photos/pe5pe/8332893057",
+  "licenca": "CC BY 2.0"
+ },
+ "red": {
+  "arquivo": "5a99c380afcaf4de.webp",
+  "autor": "Antoine Bertier",
+  "titulo": "Strawberries !",
+  "origem": "https://www.flickr.com/photos/antoine_bertier/2642864617",
+  "licenca": "CC BY 2.0"
+ },
+ "yellow": {
+  "arquivo": "93b6e625952f21b0.webp",
+  "autor": "peachberry98",
+  "titulo": "French sunflowers",
+  "origem": "https://www.flickr.com/photos/24334583@N06/2328808401",
+  "licenca": "CC BY 2.0"
+ },
+ "blue": {
+  "arquivo": "a641b7d3b952daf8.webp",
+  "autor": "Jeremy Segrott",
+  "titulo": "DSCN1208[1]",
+  "origem": "https://www.flickr.com/photos/126337928@N05/15139081475",
+  "licenca": "CC BY 2.0"
+ },
+ "green": {
+  "arquivo": "1d04cb90d0a73962.webp",
+  "autor": "jeici1",
+  "titulo": "Eco-Logic-BeTogether",
+  "origem": "https://www.flickr.com/photos/jeicy-1/5173323430",
+  "licenca": "CC BY 2.0"
+ },
+ "black": {
+  "arquivo": "7497c74324998e8f.webp",
+  "autor": "Upsilon Andromedae",
+  "titulo": "Upside down",
+  "origem": "https://www.flickr.com/photos/upsand/16141694436",
+  "licenca": "CC BY 2.0"
+ },
+ "white": {
+  "arquivo": "1519e58e67084d02.webp",
+  "autor": "Sarah_Ackerman",
+  "titulo": "My Balcony",
+  "origem": "https://www.flickr.com/photos/sackerman519/4347559130",
+  "licenca": "CC BY 2.0"
+ },
+ "watch": {
+  "arquivo": "b27de2f1f8bdafdf.webp",
+  "autor": "sonictk",
+  "titulo": "Oyster Perpetual",
+  "origem": "https://www.flickr.com/photos/sonictk/336250425",
+  "licenca": "CC BY 2.0"
+ },
+ "gloves": {
+  "arquivo": "c7d1a7a1605b9dd2.webp",
+  "autor": "Rusty Clark - On the Air M-F 8am-noon",
+  "titulo": "Kelly Park, Merritt Island FL",
+  "origem": "https://www.flickr.com/photos/rusty_clark/8176767917",
+  "licenca": "CC BY 2.0"
+ },
+ "handbag": {
+  "arquivo": "799169960e340bc8.webp",
+  "autor": "أم حمد لتوفير ارقى الماركات",
+  "titulo": "اللون اسود 1200 ريال",
+  "origem": "https://www.flickr.com/photos/queen_of_bhr/6122450824",
+  "licenca": "CC BY 2.0"
+ },
+ "milk": {
+  "arquivo": "2d4df695e7789ea4.webp",
+  "autor": "Leslie Seaton",
+  "titulo": "LifewayKefir",
+  "origem": "https://www.flickr.com/photos/lacatholique/5194486560",
+  "licenca": "CC BY 2.0"
+ },
+ "steak": {
+  "arquivo": "1fa8385175e871f1.webp",
+  "autor": "Maia Valenzuela",
+  "titulo": "Casimir Steak + Frites",
+  "origem": "https://www.flickr.com/photos/maiabee/7248834656",
+  "licenca": "CC BY 2.0"
+ },
+ "cow": {
+  "arquivo": "a242bbc984bfe112.webp",
+  "autor": "U.S. Department of Agriculture",
+  "titulo": "Dairy Cow",
+  "origem": "https://www.flickr.com/photos/usdagov/16802162424",
+  "licenca": "CC BY 2.0"
+ },
+ "jeans": {
+  "arquivo": "adb90ed73ee470c4.webp",
+  "autor": "twitchery",
+  "titulo": "1980's Sasson Jeans",
+  "origem": "https://www.flickr.com/photos/84369496@N00/840792660",
+  "licenca": "CC BY 2.0"
+ },
+ "egg": {
+  "arquivo": "838080dd2c93d1b3.webp",
+  "autor": "soapydishwater",
+  "titulo": "Mixed Browns",
+  "origem": "https://www.flickr.com/photos/soapy/5443357800",
+  "licenca": "CC BY 2.0"
+ },
+ "chicken wings": {
+  "arquivo": "cbaedfd193a9c977.webp",
+  "autor": "Phalinn Ooi",
+  "titulo": "Ramadhan",
+  "origem": "https://www.flickr.com/photos/phalinn/7714893728",
+  "licenca": "CC BY 2.0"
+ },
+ "fried chicken": {
+  "arquivo": "465438dbf0e27ea6.webp",
+  "autor": "Walt Stoneburner",
+  "titulo": "Fast Food Chicken Nuggets",
+  "origem": "https://www.flickr.com/photos/waltstoneburner/14243316316",
+  "licenca": "CC BY 2.0"
+ },
+ "rooster": {
+  "arquivo": "604aebd7c960e588.webp",
+  "autor": "John Chu",
+  "titulo": "Wild Rooster on the Pali Lookout",
+  "origem": "https://www.flickr.com/photos/22338126@N02/15375708226",
+  "licenca": "CC BY 2.0"
+ },
+ "cocktail": {
+  "arquivo": "2c0040afab1adb4d.webp",
+  "autor": "Foodista",
+  "titulo": "Photo of Lava Flow Drinks",
+  "origem": "https://www.flickr.com/photos/foodista/3679652517",
+  "licenca": "CC BY 2.0"
+ },
+ "noodles": {
+  "arquivo": "bd10f456bd5219e6.webp",
+  "autor": "Michael Pedersen",
+  "titulo": "Noodles",
+  "origem": "https://www.flickr.com/photos/46289172@N04/4392173028",
+  "licenca": "CC BY 2.0"
+ },
+ "flour": {
+  "arquivo": "eefee1b60c0c9ed1.webp",
+  "autor": "Yusuke Kawasaki",
+  "titulo": "Apple Cobbler 2/6",
+  "origem": "https://www.flickr.com/photos/u-suke/4349056232",
+  "licenca": "CC BY 2.0"
+ },
+ "vegetables": {
+  "arquivo": "7a8c47df3cf575e5.webp",
+  "autor": "Rob124",
+  "titulo": "Elsass_006",
+  "origem": "https://www.flickr.com/photos/15472273@N07/14465423574/",
+  "licenca": "CC BY 2.0"
+ },
+ "lettuce": {
+  "arquivo": "17f26634ac0d0e4d.webp",
+  "autor": "Marilyn Roxie",
+  "titulo": "Plant Texture",
+  "origem": "https://www.flickr.com/photos/moonierocks/7994707877",
+  "licenca": "CC BY 2.0"
+ },
+ "spinach": {
+  "arquivo": "173b3068cf7ba98e.webp",
+  "autor": "Anna B",
+  "titulo": "White Chicken Alfredo Lasagna",
+  "origem": "https://www.flickr.com/photos/annas_bananas/8039953648",
+  "licenca": "CC BY 2.0"
+ },
+ "cauliflower": {
+  "arquivo": "fa7ed8d452fdd735.webp",
+  "autor": "C.E.I.P. Sambori",
+  "titulo": "COL",
+  "origem": "https://www.flickr.com/photos/45579842@N07/4186856785",
+  "licenca": "CC BY 2.0"
+ },
+ "market": {
+  "arquivo": "7106c040658a6ce0.webp",
+  "autor": "Tristan Ferne",
+  "titulo": "DSCN0232",
+  "origem": "https://www.flickr.com/photos/tristanf/50220337",
+  "licenca": "CC BY 2.0"
+ },
+ "apple": {
+  "arquivo": "105433f9d808d18e.webp",
+  "autor": "nachans",
+  "titulo": "0133",
+  "origem": "https://www.flickr.com/photos/pancakeplan/5880502739",
+  "licenca": "CC BY 2.0"
+ },
+ "mango": {
+  "arquivo": "8d7b3fbbe9d36153.webp",
+  "autor": "paz.ca",
+  "titulo": "Microsoft prova a contrastare Apple con un Mango",
+  "origem": "https://www.flickr.com/photos/pazca/5757843225/",
+  "licenca": "CC BY 2.0"
+ },
+ "juice": {
+  "arquivo": "1512d2e70fb008ba.webp",
+  "autor": "Alberto",
+  "titulo": "...Sete?",
+  "origem": "https://www.flickr.com/photos/lepence/7608700856",
+  "licenca": "CC BY 2.0"
+ },
+ "jam": {
+  "arquivo": "527dd29d5d22df8a.webp",
+  "autor": "Personal Creations",
+  "titulo": "Strawberry preserves in a bowl",
+  "origem": "https://www.flickr.com/photos/personalcreations/15120095985",
+  "licenca": "CC BY 2.0"
+ },
+ "nuts": {
+  "arquivo": "834cea1bb87fda95.webp",
+  "autor": "Pauline Mak",
+  "titulo": "Walnuts",
+  "origem": "https://www.flickr.com/photos/__my__photos/5591677002",
+  "licenca": "CC BY 2.0"
+ },
+ "tofu": {
+  "arquivo": "682fc58fe004eff9.webp",
+  "autor": "Micah Sittig",
+  "titulo": "Delish dish",
+  "origem": "https://www.flickr.com/photos/msittig/8688009707",
+  "licenca": "CC BY 2.0"
+ },
+ "potato": {
+  "arquivo": "244e751b30925b92.webp",
+  "autor": "kanenas.net",
+  "titulo": "Πατάτες",
+  "origem": "https://www.flickr.com/photos/kanenas-net/5431974444",
+  "licenca": "CC BY 2.0"
+ },
+ "soy milk": {
+  "arquivo": "2cb8cb5a6be78369.webp",
+  "autor": "juanstermonster",
+  "titulo": "Soy Milk",
+  "origem": "https://www.flickr.com/photos/juanster/3239542028",
+  "licenca": "CC BY 2.0"
+ },
+ "coffee beans": {
+  "arquivo": "0892b07b543dd3c5.webp",
+  "autor": "Ricardo 清介 八木",
+  "titulo": "Publicity photos - school works",
+  "origem": "https://www.flickr.com/photos/riyagi/15584853813",
+  "licenca": "CC BY 2.0"
+ },
+ "green tea": {
+  "arquivo": "a7b49a519a11fe35.webp",
+  "autor": "Andy Nguyen",
+  "titulo": "Tea time",
+  "origem": "https://www.flickr.com/photos/bigburpsx3/4652274788",
+  "licenca": "CC BY 2.0"
+ },
+ "black tea": {
+  "arquivo": "c080f788d9b35c30.webp",
+  "autor": "S J Pinkney",
+  "titulo": "Tea at Sunset, Egypt",
+  "origem": "https://www.flickr.com/photos/spinkney/2706572674",
+  "licenca": "CC BY 2.0"
+ },
+ "teapot": {
+  "arquivo": "4b630363a7b7fe5a.webp",
+  "autor": "Andrew Kuznetsov",
+  "titulo": "Teapot",
+  "origem": "https://www.flickr.com/photos/-cavin-/2142259160",
+  "licenca": "CC BY 2.0"
+ },
+ "teacup": {
+  "arquivo": "3ff8cca20f6f82e9.webp",
+  "autor": "bizmac",
+  "titulo": "R0018110.JPG",
+  "origem": "https://www.flickr.com/photos/bizmac/4294851354",
+  "licenca": "CC BY 2.0"
+ },
+ "tea leaves": {
+  "arquivo": "5ed49788a64063f3.webp",
+  "autor": "John Havard",
+  "titulo": "Upton Tea Nepal SFTGFOP Mai Estate",
+  "origem": "https://www.flickr.com/photos/sir_havard/17346690371",
+  "licenca": "CC BY 2.0"
+ },
+ "beer": {
+  "arquivo": "ce1f66c25b26ac2e.webp",
+  "autor": "Karl Baron",
+  "titulo": "Chilled beer mug",
+  "origem": "https://www.flickr.com/photos/kalleboo/5953288350",
+  "licenca": "CC BY 2.0"
+ },
+ "red wine": {
+  "arquivo": "8efb993428b6b7f1.webp",
+  "autor": "Vladimir Morozov",
+  "titulo": "Grapes",
+  "origem": "https://www.flickr.com/photos/27429206@N02/8163424934",
+  "licenca": "CC BY 2.0"
+ },
+ "bar": {
+  "arquivo": "25a36455dee3446f.webp",
+  "autor": "Chad K",
+  "titulo": "The bar at Beatrice & Woodsley",
+  "origem": "https://www.flickr.com/photos/chad_k/4083483885",
+  "licenca": "CC BY 2.0"
+ },
+ "wine glass": {
+  "arquivo": "c89bc226e65b79ad.webp",
+  "autor": "Claudio Matsuoka",
+  "titulo": "Glasses (uncropped)",
+  "origem": "https://www.flickr.com/photos/cmatsuoka/3242751880",
+  "licenca": "CC BY 2.0"
+ },
+ "ice cream": {
+  "arquivo": "5204e9795e9e0b56.webp",
+  "autor": "Fiona Henderson",
+  "titulo": "Passionfruit ice-cream",
+  "origem": "https://www.flickr.com/photos/fifikins/2337157374",
+  "licenca": "CC BY 2.0"
+ },
+ "iced coffee": {
+  "arquivo": "fdddf808f238c1fa.webp",
+  "autor": "Alper Çuğun",
+  "titulo": "Iced flat white at the end of the world",
+  "origem": "https://www.flickr.com/photos/alper/14393277968",
+  "licenca": "CC BY 2.0"
+ },
+ "refrigerator": {
+  "arquivo": "2af96398f940d530.webp",
+  "autor": "Snarky1",
+  "titulo": "PICT0059",
+  "origem": "https://www.flickr.com/photos/snarky1/739680609",
+  "licenca": "CC BY 2.0"
+ },
+ "ice cube": {
+  "arquivo": "f81dd104234c74c5.webp",
+  "autor": "Leonid Mamchenkov",
+  "titulo": "img_8538",
+  "origem": "https://www.flickr.com/photos/mamchenkov/146250548",
+  "licenca": "CC BY 2.0"
+ },
+ "volcano": {
+  "arquivo": "ba6ef5189a5a110e.webp",
+  "autor": "Edi Susanto",
+  "titulo": "Merapii",
+  "origem": "https://www.flickr.com/photos/edysoesanto/5863495999",
+  "licenca": "CC BY 2.0"
+ },
+ "ham": {
+  "arquivo": "631f5c95ba50fa3e.webp",
+  "autor": "ssour",
+  "titulo": "Roasted Ham",
+  "origem": "https://www.flickr.com/photos/camusa/1974281793/",
+  "licenca": "CC BY 2.0"
+ },
+ "fire extinguisher": {
+  "arquivo": "2da5135be28c98e6.webp",
+  "autor": "Paul Williams",
+  "titulo": "Gaggle Holiday 2010",
+  "origem": "https://www.flickr.com/photos/skenmy/4500266459",
+  "licenca": "CC BY 2.0"
+ },
+ "lighter": {
+  "arquivo": "592c3035012a3f3e.webp",
+  "autor": "Jesse! S?",
+  "titulo": "Day 327 of 365 - Lighter",
+  "origem": "https://www.flickr.com/photos/jesssseeee/6642548007",
+  "licenca": "CC BY 2.0"
+ },
+ "restaurant": {
+  "arquivo": "9399ccb98175098c.webp",
+  "autor": "Gabriel Garcia Marengo",
+  "titulo": "Eatme.ch",
+  "origem": "https://www.flickr.com/photos/gabrielgm/15806092458",
+  "licenca": "CC BY 2.0"
+ },
+ "coffee shop": {
+  "arquivo": "340e269f4784c396.webp",
+  "autor": "Randy Robertson",
+  "titulo": "Caffe Vittoria",
+  "origem": "https://www.flickr.com/photos/randysonofrobert/2442813351",
+  "licenca": "CC BY 2.0"
+ },
+ "museum": {
+  "arquivo": "425c56d1f98706dc.webp",
+  "autor": "Robert Linsdell",
+  "titulo": "Canadian Museum of Nature, McLeod St, Ottawa (492037)",
+  "origem": "https://www.flickr.com/photos/boblinsdell/9447770293",
+  "licenca": "CC BY 2.0"
+ },
+ "library": {
+  "arquivo": "3626fef884c65ec7.webp",
+  "autor": "jwalsh",
+  "titulo": "IMG_7567.JPG",
+  "origem": "https://www.flickr.com/photos/jwalsh_/10483486783",
+  "licenca": "CC BY 2.0"
+ },
+ "traffic light": {
+  "arquivo": "548c1805b8e211bd.webp",
+  "autor": "Toumi Fethi",
+  "titulo": "DSCF2502",
+  "origem": "https://www.flickr.com/photos/134317410@N02/19132418623",
+  "licenca": "CC BY 2.0"
+ },
+ "lamp": {
+  "arquivo": "4f94ad04df867ad5.webp",
+  "autor": "David Costa",
+  "titulo": "Walnut-Brass Lamp",
+  "origem": "https://www.flickr.com/photos/101899087@N06/14272840908",
+  "licenca": "CC BY 2.0"
+ },
+ "street light": {
+  "arquivo": "15362b7c65f87cc4.webp",
+  "autor": "candiche",
+  "titulo": "P1130419.JPG",
+  "origem": "https://www.flickr.com/photos/candiche/472825433",
+  "licenca": "CC BY 2.0"
+ },
+ "light bulb": {
+  "arquivo": "7b8a74d6f2dad295.webp",
+  "autor": "Ramunas Geciauskas",
+  "titulo": "Idea Bulb",
+  "origem": "https://www.flickr.com/photos/qisur/4351196974",
+  "licenca": "CC BY 2.0"
+ },
+ "shoes": {
+  "arquivo": "5c1766adaaedb914.webp",
+  "autor": "Kazuya Yasui",
+  "titulo": "business shoes",
+  "origem": "https://www.flickr.com/photos/33365304@N06/4743446734",
+  "licenca": "CC BY 2.0"
+ },
+ "sneakers": {
+  "arquivo": "c26b6d29129d509f.webp",
+  "autor": "Leonid Mamchenkov",
+  "titulo": "Old shoes",
+  "origem": "https://www.flickr.com/photos/mamchenkov/134533720",
+  "licenca": "CC BY 2.0"
+ },
+ "high heels": {
+  "arquivo": "6c17a6d68008d15d.webp",
+  "autor": "Prat PR",
+  "titulo": "SARENZA W13 Eva Turner Malti Dam 3.380 SEK",
+  "origem": "https://www.flickr.com/photos/pratpr/10166752816",
+  "licenca": "CC BY 2.0"
+ },
+ "sandals": {
+  "arquivo": "ff25bd6655d801db.webp",
+  "autor": "Duncan Hull",
+  "titulo": "Shimano Sandals",
+  "origem": "https://www.flickr.com/photos/dullhunk/3491433079",
+  "licenca": "CC BY 2.0"
+ },
+ "slippers": {
+  "arquivo": "a8e809fb46ed9a29.webp",
+  "autor": "Lea",
+  "titulo": "Z's sandals",
+  "origem": "https://www.flickr.com/photos/digitalea/6181132705",
+  "licenca": "CC BY 2.0"
+ },
+ "rain boots": {
+  "arquivo": "c56ef65ebe703870.webp",
+  "autor": "Jen Knoedl",
+  "titulo": "DSC02956",
+  "origem": "https://www.flickr.com/photos/40648063@N06/6187740281",
+  "licenca": "CC BY 2.0"
+ },
+ "crosswalk": {
+  "arquivo": "e1a67941e8500704.webp",
+  "autor": "Helena",
+  "titulo": "Zebra to ????",
+  "origem": "https://www.flickr.com/photos/heleenmeijer/6886702365",
+  "licenca": "CC BY 2.0"
+ },
+ "zebra": {
+  "arquivo": "111af929789dfa8f.webp",
+  "autor": "Nathan Bittinger",
+  "titulo": "Zebra",
+  "origem": "https://www.flickr.com/photos/nate_kate/5703431455",
+  "licenca": "CC BY 2.0"
+ },
+ "hippo": {
+  "arquivo": "2e445d7ab044e596.webp",
+  "autor": "Alexander Bonilla",
+  "titulo": "El Hipopótamo Alfredito",
+  "origem": "https://www.flickr.com/photos/lexdjelectronic/7917443598",
+  "licenca": "CC BY 2.0"
+ },
+ "toilet": {
+  "arquivo": "b12dfd0e4ca9b801.webp",
+  "autor": "Sam Preap",
+  "titulo": "shop renovation (1 of 1)-4",
+  "origem": "https://www.flickr.com/photos/sampreap/7034644515",
+  "licenca": "CC BY 2.0"
+ }
+}

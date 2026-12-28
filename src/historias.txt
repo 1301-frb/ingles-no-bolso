@@ -1,0 +1,115 @@
+# "@": id|português|inglês|resumo. Depois, cada frase em três linhas: presente, passado e futuro.
+@cafe|O café da manhã|Morning coffee|Uma pessoa toma café e conversa com um amigo.
+Every morning, I go to the coffee shop.|Toda manhã, eu vou à cafeteria.
+Yesterday morning, I went to the coffee shop.|Ontem de manhã, eu fui à cafeteria.
+Tomorrow morning, I will go to the coffee shop.|Amanhã de manhã, eu vou à cafeteria.
+I buy a coffee and a piece of cake.|Compro um café e um pedaço de bolo.
+I bought a coffee and a piece of cake.|Comprei um café e um pedaço de bolo.
+I will buy a coffee and a piece of cake.|Vou comprar um café e um pedaço de bolo.
+The coffee is very hot.|O café está muito quente.
+The coffee was very hot.|O café estava muito quente.
+The coffee will be very hot.|O café vai estar muito quente.
+I talk to a friend.|Converso com um amigo.
+I talked to a friend.|Conversei com um amigo.
+I will talk to a friend.|Vou conversar com um amigo.
+He speaks fast, but I understand.|Ele fala rápido, mas eu entendo.
+He spoke fast, but I understood.|Ele falou rápido, mas eu entendi.
+He will speak fast, but I will understand.|Ele vai falar rápido, mas eu vou entender.
+I feel happy.|Eu fico feliz.
+I felt happy.|Eu fiquei feliz.
+I will feel happy.|Eu vou ficar feliz.
+@trabalho|Um dia de trabalho|A day at work|Do trem até a última reunião.
+Every day, I take the train to work.|Todo dia, vou de trem para o trabalho.
+Yesterday, I took the train to work.|Ontem, fui de trem para o trabalho.
+Tomorrow, I will take the train to work.|Amanhã, vou de trem para o trabalho.
+I get to the office at nine.|Chego ao escritório às nove.
+I got to the office at nine.|Cheguei ao escritório às nove.
+I will get to the office at nine.|Vou chegar ao escritório às nove.
+I read my emails and write a report.|Leio meus e-mails e escrevo um relatório.
+I read my emails and wrote a report.|Li meus e-mails e escrevi um relatório.
+I will read my emails and write a report.|Vou ler meus e-mails e escrever um relatório.
+My boss has a question.|Meu chefe tem uma pergunta.
+My boss had a question.|Meu chefe teve uma pergunta.
+My boss will have a question.|Meu chefe vai ter uma pergunta.
+We eat lunch together.|Almoçamos juntos.
+We ate lunch together.|Almoçamos juntos.
+We will eat lunch together.|Vamos almoçar juntos.
+I leave at six and I am tired.|Saio às seis e estou cansado.
+I left at six and I was tired.|Saí às seis e estava cansado.
+I will leave at six and I will be tired.|Vou sair às seis e vou estar cansado.
+@viagem|A viagem de avião|The plane trip|Férias em Nova York.
+Every year, we fly to New York.|Todo ano, voamos para Nova York.
+Last year, we flew to New York.|No ano passado, voamos para Nova York.
+Next year, we will fly to New York.|No ano que vem, vamos voar para Nova York.
+We get to the airport early.|Chegamos cedo ao aeroporto.
+We got to the airport early.|Chegamos cedo ao aeroporto.
+We will get to the airport early.|Vamos chegar cedo ao aeroporto.
+I show my passport at the gate.|Mostro meu passaporte no portão.
+I showed my passport at the gate.|Mostrei meu passaporte no portão.
+I will show my passport at the gate.|Vou mostrar meu passaporte no portão.
+The flight takes ten hours.|O voo leva dez horas.
+The flight took ten hours.|O voo levou dez horas.
+The flight will take ten hours.|O voo vai levar dez horas.
+I sleep and watch two movies.|Durmo e vejo dois filmes.
+I slept and watched two movies.|Dormi e vi dois filmes.
+I will sleep and watch two movies.|Vou dormir e ver dois filmes.
+We see the city from the window.|Vemos a cidade pela janela.
+We saw the city from the window.|Vimos a cidade pela janela.
+We will see the city from the window.|Vamos ver a cidade pela janela.
+@jantar|O jantar no restaurante|Dinner at the restaurant|Dois amigos pedem peixe e dividem a conta.
+Every Friday, we have dinner at a restaurant.|Toda sexta, jantamos em um restaurante.
+Last Friday, we had dinner at a restaurant.|Na sexta passada, jantamos em um restaurante.
+Next Friday, we will have dinner at a restaurant.|Na próxima sexta, vamos jantar em um restaurante.
+The waiter brings the menu.|O garçom traz o cardápio.
+The waiter brought the menu.|O garçom trouxe o cardápio.
+The waiter will bring the menu.|O garçom vai trazer o cardápio.
+I choose the fish.|Eu escolho o peixe.
+I chose the fish.|Eu escolhi o peixe.
+I will choose the fish.|Eu vou escolher o peixe.
+My friend drinks red wine.|Meu amigo bebe vinho tinto.
+My friend drank red wine.|Meu amigo bebeu vinho tinto.
+My friend will drink red wine.|Meu amigo vai beber vinho tinto.
+The food is delicious.|A comida é deliciosa.
+The food was delicious.|A comida estava deliciosa.
+The food will be delicious.|A comida vai estar deliciosa.
+We pay the check and leave a tip.|Pagamos a conta e deixamos gorjeta.
+We paid the check and left a tip.|Pagamos a conta e deixamos gorjeta.
+We will pay the check and leave a tip.|Vamos pagar a conta e deixar gorjeta.
+@perdido|Perdido na cidade|Lost in the city|Uma mulher ajuda a achar o metrô.
+Every Saturday, I get lost in the city.|Todo sábado, eu me perco na cidade.
+Last Saturday, I got lost in the city.|No sábado passado, eu me perdi na cidade.
+Next Saturday, I will get lost in the city.|No próximo sábado, eu vou me perder na cidade.
+I look at the map on my phone.|Olho o mapa no celular.
+I looked at the map on my phone.|Olhei o mapa no celular.
+I will look at the map on my phone.|Vou olhar o mapa no celular.
+I ask a woman for help.|Peço ajuda a uma mulher.
+I asked a woman for help.|Pedi ajuda a uma mulher.
+I will ask a woman for help.|Vou pedir ajuda a uma mulher.
+She tells me to turn left.|Ela me diz para virar à esquerda.
+She told me to turn left.|Ela me disse para virar à esquerda.
+She will tell me to turn left.|Ela vai me dizer para virar à esquerda.
+I find the subway station.|Encontro a estação de metrô.
+I found the subway station.|Encontrei a estação de metrô.
+I will find the subway station.|Vou encontrar a estação de metrô.
+I come back to the hotel at ten.|Volto para o hotel às dez.
+I came back to the hotel at ten.|Voltei para o hotel às dez.
+I will come back to the hotel at ten.|Vou voltar para o hotel às dez.
+@praia|Um domingo na praia|A Sunday at the beach|A família aproveita o sol.
+Every Sunday, my family goes to the beach.|Todo domingo, minha família vai à praia.
+Last Sunday, my family went to the beach.|No domingo passado, minha família foi à praia.
+Next Sunday, my family will go to the beach.|No próximo domingo, minha família vai à praia.
+My father drives the car.|Meu pai dirige o carro.
+My father drove the car.|Meu pai dirigiu o carro.
+My father will drive the car.|Meu pai vai dirigir o carro.
+The children swim and run.|As crianças nadam e correm.
+The children swam and ran.|As crianças nadaram e correram.
+The children will swim and run.|As crianças vão nadar e correr.
+We eat ice cream.|Tomamos sorvete.
+We ate ice cream.|Tomamos sorvete.
+We will eat ice cream.|Vamos tomar sorvete.
+I take many pictures.|Tiro muitas fotos.
+I took many pictures.|Tirei muitas fotos.
+I will take many pictures.|Vou tirar muitas fotos.
+At night, we sleep very well.|À noite, dormimos muito bem.
+At night, we slept very well.|À noite, dormimos muito bem.
+At night, we will sleep very well.|À noite, vamos dormir muito bem.

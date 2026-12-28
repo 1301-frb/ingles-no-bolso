@@ -1,0 +1,370 @@
+# "@" abre um tema: id|português|inglês. Cada linha: inglês|português|nota.
+@comum|As mais usadas|Most common words
+thing|coisa|
+time|tempo, hora, vez|“Two times” é duas vezes; “what time” é que horas.
+year|ano|
+day|dia|
+way|jeito, caminho|
+life|vida|
+work|trabalho, trabalhar|
+place|lugar|
+home|casa, lar|“House” é a construção; “home” é o lar. Diz-se “go home”, sem “to”.
+house|casa (construção)|
+money|dinheiro|Não tem plural.
+people|pessoas|É o plural de “person” e pede verbo no plural: people are.
+person|pessoa|
+name|nome|
+number|número|
+word|palavra|
+question|pergunta|
+answer|resposta|O “w” é mudo.
+problem|problema|
+help|ajuda, ajudar|
+@lugares|Lugares|Places
+airport|aeroporto|
+train station|estação de trem|
+hotel|hotel|A força fica no fim: ho-TEL.
+shop|loja|
+supermarket|supermercado|
+market|mercado, feira|
+mall|shopping|“Shopping” em inglês é a ação de fazer compras.
+restaurant|restaurante|
+coffee shop|cafeteria|
+bank|banco|
+hospital|hospital|
+pharmacy|farmácia|Também se diz “drugstore”.
+park|parque|
+museum|museu|
+bathroom|banheiro|
+school|escola|
+office|escritório|
+beach|praia|Segure o “i” longo, para não confundir com um palavrão.
+bookstore|livraria|
+library|biblioteca|
+convenience store|loja de conveniência|
+flower shop|floricultura|
+street|rua|
+bar|bar|
+@andar|Transporte|Transport
+airplane|avião|
+train|trem|
+subway|metrô|
+car|carro|
+bus|ônibus|
+taxi|táxi|
+bicycle|bicicleta|No dia a dia, “bike”.
+boat|barco|
+driver|motorista|
+ticket|passagem, ingresso, multa|
+map|mapa|
+luggage|bagagem|Não tem plural.
+suitcase|mala|
+passport|passaporte|
+gate|portão de embarque|
+entrance|entrada|
+exit|saída|
+flight|voo|O “gh” é mudo.
+traffic light|semáforo|
+crosswalk|faixa de pedestres|
+@comer|Comida|Food
+breakfast|café da manhã|
+lunch|almoço|
+dinner|jantar|
+beef|carne de boi|O animal é “cow”; a carne é “beef”.
+chicken|frango, galinha|
+pork|carne de porco|
+fish|peixe|
+egg|ovo|
+rice|arroz|
+beans|feijão|
+bread|pão|
+cheese|queijo|
+butter|manteiga|
+vegetables|legumes e verduras|São só três sílabas: VEDJ-ta-bols.
+fruit|fruta|
+apple|maçã|
+banana|banana|
+mango|manga|
+potato|batata|
+onion|cebola|
+soup|sopa|
+salt|sal|
+sugar|açúcar|
+pepper|pimenta, pimentão|
+jam|geleia|
+nuts|nozes, castanhas|
+ham|presunto|
+steak|bife|Rima com “cake”.
+hamburger|hambúrguer|
+noodles|macarrão oriental|
+ice cream|sorvete|
+cake|bolo|
+lettuce|alface|
+spinach|espinafre|
+cauliflower|couve-flor|
+flour|farinha de trigo|Soa igual a “flower”, flor.
+tofu|tofu|
+fried chicken|frango frito|
+chicken wings|asinhas de frango|
+@beber|Bebidas|Drinks
+water|água|
+hot water|água quente|
+ice water|água gelada|
+mineral water|água mineral|
+coffee|café|
+iced coffee|café gelado|
+tea|chá|
+green tea|chá verde|
+black tea|chá preto|
+milk|leite|
+juice|suco|
+soda|refrigerante|
+beer|cerveja|
+red wine|vinho tinto|
+cocktail|coquetel|
+soy milk|leite de soja|
+@objetos|Celular e objetos|Phone and objects
+phone|telefone, celular|
+cell phone|celular|“Celular” não existe em inglês; no Reino Unido é “mobile”.
+computer|computador|
+charger|carregador|
+battery|bateria, pilha|
+camera|câmera|
+earphones|fones de ouvido|
+television|televisão|
+movie|filme|
+credit card|cartão de crédito|
+wallet|carteira|
+key|chave|
+umbrella|guarda-chuva|
+glasses|óculos|
+backpack|mochila|
+handbag|bolsa de mão|
+book|livro|
+pen|caneta|
+lighter|isqueiro|
+teapot|bule|
+teacup|xícara de chá|
+wine glass|taça de vinho|
+glass|copo, vidro|
+coffee beans|grãos de café|
+tea leaves|folhas de chá|“Leaf” no singular, “leaves” no plural.
+@casa|Casa|Home
+door|porta|
+window|janela|
+kitchen|cozinha|
+bedroom|quarto|
+living room|sala de estar|
+bed|cama|
+table|mesa|
+chair|cadeira|
+refrigerator|geladeira|No dia a dia, “fridge”.
+washing machine|máquina de lavar|
+elevator|elevador|No Reino Unido, “lift”.
+toilet|vaso sanitário|
+lamp|abajur|
+light bulb|lâmpada|
+street light|poste de luz|
+fire extinguisher|extintor de incêndio|
+towel|toalha|
+soap|sabonete|Não é sopa: sopa é “soup”.
+ice cube|cubo de gelo|
+@roupa|Roupas e cores|Clothes and colors
+clothes|roupas|Uma sílaba só. Soa quase como “close”, fechar.
+shirt|camisa|
+T-shirt|camiseta|
+pants|calça|Sempre no plural.
+jeans|calça jeans|
+dress|vestido|
+jacket|jaqueta|
+shoes|sapatos|
+sneakers|tênis|
+high heels|sapatos de salto alto|
+sandals|sandálias|
+slippers|chinelos|
+rain boots|botas de chuva|
+gloves|luvas|
+watch|relógio de pulso|Como verbo, é assistir.
+red|vermelho|
+yellow|amarelo|
+blue|azul|
+green|verde|
+black|preto|
+white|branco|
+@tempo|Dias, horas e tempo|Days, time and weather
+today|hoje|
+tomorrow|amanhã|
+yesterday|ontem|
+now|agora|
+morning|manhã|
+afternoon|tarde|
+night|noite|
+Monday|segunda-feira|Dias da semana sempre com maiúscula.
+Tuesday|terça-feira|
+Wednesday|quarta-feira|O primeiro “d” é mudo.
+Thursday|quinta-feira|
+Friday|sexta-feira|
+Saturday|sábado|
+Sunday|domingo|
+week|semana|
+month|mês|
+hour|hora (duração)|O “h” é mudo: “an hour”.
+minute|minuto|
+rain|chuva|
+sun|sol|
+snow|neve|
+volcano|vulcão|
+@pessoas|Família e pessoas|Family and people
+mother|mãe|
+father|pai|
+parents|pais (pai e mãe)|Não são parentes: parentes são “relatives”.
+brother|irmão|
+sister|irmã|
+son|filho|Soa igual a “sun”, sol.
+daughter|filha|O “gh” é mudo.
+husband|marido|
+wife|esposa|
+friend|amigo, amiga|
+child|criança|O plural é irregular: “children”.
+man|homem|O plural é “men”.
+woman|mulher|O plural é “women”, que soa “uí-men”.
+boss|chefe|
+teacher|professor, professora|
+doctor|médico, médica|
+waiter|garçom|
+student|estudante|
+@corpo|Corpo|Body
+head|cabeça|
+eye|olho|
+ear|orelha, ouvido|
+mouth|boca|
+tooth|dente|O plural é “teeth”.
+hand|mão|
+arm|braço|
+leg|perna|
+foot|pé|O plural é “feet”.
+back|costas|
+heart|coração|
+@animais|Animais|Animals
+dog|cachorro|
+cat|gato|
+bird|pássaro|
+cow|vaca|
+horse|cavalo|
+rooster|galo|
+zebra|zebra|
+hippo|hipopótamo|Forma curta de “hippopotamus”.
+@descrever|Como é|Describing
+good|bom|
+bad|ruim|
+big|grande|
+small|pequeno|
+hot|quente|
+cold|frio|
+new|novo|
+old|velho|
+happy|feliz|
+sad|triste|
+tired|cansado|
+hungry|com fome|“I'm hungry”: em inglês você é ou está faminto.
+thirsty|com sede|
+easy|fácil|
+difficult|difícil|
+fast|rápido|
+slow|lento|
+cheap|barato|
+expensive|caro|
+beautiful|bonito, lindo|
+important|importante|
+busy|ocupado|
+late|atrasado, tarde|
+early|cedo|
+@acoes|Ações|Actions
+be|ser, estar|
+have|ter|
+do|fazer|Tarefas e atividades: do homework, do exercise.
+make|fazer, criar|Produzir algo: make a cake, make a decision.
+go|ir|
+come|vir|
+get|conseguir, pegar, ficar|Um dos verbos mais usados, com muitos sentidos.
+say|dizer|
+tell|contar, dizer a alguém|Pede a pessoa: “tell me”. Com “say”, use “say to me”.
+speak|falar|
+see|ver|
+look|olhar|“Look at” alguma coisa.
+listen|ouvir com atenção|O “t” é mudo. “Listen to” alguma coisa.
+eat|comer|
+drink|beber|
+buy|comprar|
+pay|pagar|
+give|dar|
+take|pegar, levar|
+know|saber, conhecer|O “k” é mudo.
+think|pensar, achar|
+want|querer|
+need|precisar|Sem preposição: “I need water”.
+like|gostar|Sem preposição: “I like coffee”.
+write|escrever|O “w” é mudo.
+read|ler|O passado se escreve igual, mas soa como “red”.
+study|estudar|
+learn|aprender|
+sleep|dormir|
+drive|dirigir|
+walk|andar a pé|O “l” é mudo.
+live|morar, viver|
+find|encontrar|
+leave|sair, deixar|
+@falsos|Falsos amigos|False friends
+actually|na verdade|Parece “atualmente”, que é “currently”.
+pretend|fingir|Parece “pretender”, que é “intend”.
+push|empurrar|Parece “puxar”, que é “pull”. Está em quase toda porta!
+pull|puxar|
+attend|comparecer, frequentar|Parece “atender”, que é “answer” (telefone) ou “help”.
+assist|ajudar|Parece “assistir”, que é “watch”.
+realize|perceber|Parece “realizar”, que é “carry out” ou “achieve”.
+college|faculdade|Parece “colégio”, que é “high school”.
+relatives|parentes|Parece “relativos”.
+fabric|tecido|Parece “fábrica”, que é “factory”.
+lecture|palestra, aula|Parece “leitura”, que é “reading”.
+novel|romance (livro)|Parece “novela”, que é “soap opera”.
+costume|fantasia|Parece “costume”, que é “habit” ou “custom”.
+exquisite|requintado|Parece “esquisito”, que é “weird”.
+eventually|no fim, mais cedo ou mais tarde|Parece “eventualmente”, que é “occasionally”.
+sensible|sensato|Parece “sensível”, que é “sensitive”.
+notice|perceber, aviso|Parece “notícia”, que é “news”.
+support|apoiar|Parece “suportar”, que é “stand” ou “bear”.
+intend|pretender|
+currently|atualmente|
+lunch box|marmita|Não confunda “lunch”, almoço, com “lanche”, que é “snack”.
+@expressoes|Expressões do dia a dia|Idioms
+It's raining cats and dogs.|Está chovendo canivetes.|Ao pé da letra: chovendo gatos e cachorros.
+Piece of cake.|Moleza.|Ao pé da letra: pedaço de bolo.
+Break a leg!|Boa sorte!|Ao pé da letra: quebre uma perna. Dito antes de uma apresentação.
+It costs an arm and a leg.|Custa os olhos da cara.|Ao pé da letra: custa um braço e uma perna.
+Speak of the devil.|Falando no diabo.|Quando a pessoa de quem se fala aparece.
+Better late than never.|Antes tarde do que nunca.|
+Once in a blue moon.|De vez em nunca.|Ao pé da letra: uma vez na lua azul.
+I'm under the weather.|Não estou muito bem.|Ao pé da letra: embaixo do tempo.
+Hit the road.|Pegar a estrada.|
+Call it a day.|Encerrar por hoje.|
+It's up to you.|Você decide.|
+Never mind.|Deixa pra lá.|
+Long time no see!|Há quanto tempo!|
+Make yourself at home.|Sinta-se em casa.|
+Keep an eye on it.|Fique de olho nisso.|
+Kill two birds with one stone.|Matar dois coelhos com uma cajadada só.|Em inglês são dois pássaros e uma pedra.
+When in Rome, do as the Romans do.|Em Roma, faça como os romanos.|
+@fala|Inglês falado|Spoken English
+gonna|vai, vou (futuro)|É “going to” dito rápido. Só na fala, não escreva em e-mails.
+wanna|quero, quer|É “want to” dito rápido.
+gotta|tenho que|É “got to” dito rápido.
+kinda|meio, mais ou menos|É “kind of” dito rápido.
+I'm gonna call you.|Vou te ligar.|I am going to call you.
+Do you wanna go?|Quer ir?|Do you want to go?
+I gotta go.|Tenho que ir.|I have got to go.
+What's up?|E aí?|
+You guys|vocês|Serve para homens e mulheres.
+Awesome!|Demais!|
+Got it.|Entendi.|
+Sounds good.|Combinado.|
+No worries.|Tranquilo.|

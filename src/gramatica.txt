@@ -1,0 +1,182 @@
+# "@": id|português|texto. "v": verbo com todas as formas. "a": adjetivo com os graus. ">": exemplo (inglês|português|nota).
+# v base|passado|particípio|-ing|3ª pessoa|complemento|eu presente,eu passado,ela passado,gerúndio,infinitivo,ela presente|complemento em português
+# a adjetivo|comparativo|superlativo|português|mais|o mais
+@verbos|Verbos|O verbo inglês quase não muda: só ganha “s” com he, she e it. O tempo vem de palavras como will, did e have. Toque em um verbo para ver e ouvir todas as formas.
+v eat|ate|eaten|eating|eats|breakfast at home|tomo,tomei,tomou,tomando,tomar,toma|café da manhã em casa
+v drink|drank|drunk|drinking|drinks|green tea|bebo,bebi,bebeu,bebendo,beber,bebe|chá verde
+v go|went|gone|going|goes|to the beach|vou,fui,foi,indo,ir,vai|à praia
+v do|did|done|doing|does|my homework|faço,fiz,fez,fazendo,fazer,faz|minha lição de casa
+v make|made|made|making|makes|a cake|faço,fiz,fez,fazendo,fazer,faz|um bolo
+v buy|bought|bought|buying|buys|bread|compro,comprei,comprou,comprando,comprar,compra|pão
+v pay|paid|paid|paying|pays|the bill|pago,paguei,pagou,pagando,pagar,paga|a conta
+v take|took|taken|taking|takes|the bus|pego,peguei,pegou,pegando,pegar,pega|o ônibus
+v speak|spoke|spoken|speaking|speaks|to the teacher|falo,falei,falou,falando,falar,fala|com o professor
+v write|wrote|written|writing|writes|in English|escrevo,escrevi,escreveu,escrevendo,escrever,escreve|em inglês
+v study|studied|studied|studying|studies|at night|estudo,estudei,estudou,estudando,estudar,estuda|à noite
+v drive|drove|driven|driving|drives|to work|dirijo,dirigi,dirigiu,dirigindo,dirigir,dirige|até o trabalho
+v work|worked|worked|working|works|from home|trabalho,trabalhei,trabalhou,trabalhando,trabalhar,trabalha|de casa
+v sleep|slept|slept|sleeping|sleeps|in the car|durmo,dormi,dormiu,dormindo,dormir,dorme|no carro
+v walk|walked|walked|walking|walks|in the park|ando,andei,andou,andando,andar,anda|no parque
+v listen|listened|listened|listening|listens|to the news|ouço,ouvi,ouviu,ouvindo,ouvir,ouve|o noticiário
+@irregulares|Irregulares|Presente, passado e particípio, nesta ordem. Ouça e repita os três de uma vez, como uma música. O particípio aparece depois de “have”: I have gone.
+> be, was, been|ser, estar|Com you, we e they, o passado é “were”.
+> have, had, had|ter|
+> do, did, done|fazer|
+> go, went, gone|ir|
+> come, came, come|vir|
+> get, got, gotten|conseguir, ficar|No inglês britânico, o particípio é “got”.
+> give, gave, given|dar|
+> take, took, taken|pegar, levar|
+> see, saw, seen|ver|
+> eat, ate, eaten|comer|
+> drink, drank, drunk|beber|
+> speak, spoke, spoken|falar|
+> write, wrote, written|escrever|
+> drive, drove, driven|dirigir|
+> know, knew, known|saber, conhecer|
+> fly, flew, flown|voar|
+> buy, bought, bought|comprar|
+> bring, brought, brought|trazer|
+> think, thought, thought|pensar|
+> teach, taught, taught|ensinar|
+> say, said, said|dizer|“Said” soa como “séd”.
+> tell, told, told|contar|
+> pay, paid, paid|pagar|
+> make, made, made|fazer, criar|
+> find, found, found|encontrar|
+> leave, left, left|sair, deixar|
+> feel, felt, felt|sentir|
+> sleep, slept, slept|dormir|
+> meet, met, met|conhecer, encontrar|
+> lose, lost, lost|perder|
+> send, sent, sent|mandar|
+> spend, spent, spent|gastar|
+> choose, chose, chosen|escolher|
+> forget, forgot, forgotten|esquecer|
+> begin, began, begun|começar|
+> put, put, put|pôr|Não muda.
+> cut, cut, cut|cortar|Não muda.
+> cost, cost, cost|custar|Não muda.
+@comparar|Comparar|Adjetivo curto ganha -er e -est: small, smaller, the smallest. Adjetivo longo usa “more” e “the most”. Toque em um para ver os graus.
+a big|bigger|the biggest|grande|maior|o maior
+a small|smaller|the smallest|pequeno|menor|o menor
+a cheap|cheaper|the cheapest|barato|mais barato|o mais barato
+a expensive|more expensive|the most expensive|caro|mais caro|o mais caro
+a good|better|the best|bom|melhor|o melhor
+a bad|worse|the worst|ruim|pior|o pior
+a easy|easier|the easiest|fácil|mais fácil|o mais fácil
+a difficult|more difficult|the most difficult|difícil|mais difícil|o mais difícil
+a fast|faster|the fastest|rápido|mais rápido|o mais rápido
+a happy|happier|the happiest|feliz|mais feliz|o mais feliz
+a old|older|the oldest|velho|mais velho|o mais velho
+a beautiful|more beautiful|the most beautiful|bonito|mais bonito|o mais bonito
+> The train is faster than the bus.|O trem é mais rápido que o ônibus.|Para comparar dois, use “than”.
+> This hotel is as good as that one.|Este hotel é tão bom quanto aquele.|“As… as” é tão… quanto.
+@pronomes|Pronomes|Em inglês a frase precisa de sujeito: não se diz “is raining”, e sim “it is raining”. Coisas e animais são “it”.
+> I like it.|Eu gosto disso.|I (sujeito), me (objeto), my (meu), mine (o meu).
+> Can you help me?|Você pode me ajudar?|
+> You are my friend.|Você é meu amigo.|“You” serve para você e vocês.
+> He lost his keys.|Ele perdeu as chaves dele.|“His” é dele.
+> She called her mother.|Ela ligou para a mãe dela.|“Her” é dela.
+> It is raining.|Está chovendo.|O “it” não se traduz, mas é obrigatório.
+> We love our house.|Adoramos nossa casa.|
+> They brought their children.|Eles trouxeram os filhos deles.|
+> This book is mine.|Este livro é meu.|“Mine” vai sozinho; “my” vem antes da coisa.
+> Is this seat yours?|Este lugar é seu?|
+> These shoes are new.|Estes sapatos são novos.|This, these: perto. That, those: longe.
+> I like those shoes.|Gosto daqueles sapatos.|
+@artigos|A, an, the, some|“A” e “an” são um ou uma; “an” vem antes de som de vogal. “The” é o, a, os, as, só para algo específico.
+> I have a car.|Tenho um carro.|
+> I ate an apple.|Comi uma maçã.|
+> We waited for an hour.|Esperamos uma hora.|O “h” é mudo, então soa como vogal.
+> She goes to a university.|Ela estuda em uma universidade.|Começa com som de “iu”, então é “a”.
+> The coffee is cold.|O café está frio.|Aquele café específico.
+> I love coffee.|Adoro café.|Coisas em geral não levam “the”.
+> I need some water.|Preciso de um pouco de água.|“Some” em afirmações.
+> Do you have any questions?|Você tem alguma pergunta?|“Any” em perguntas e negativas.
+> There are many people here.|Tem muita gente aqui.|“Many” para o que se conta.
+> I don't have much time.|Não tenho muito tempo.|“Much” para o que não se conta.
+> There is a bank on the corner.|Tem um banco na esquina.|“There is” para um, “there are” para vários. Nunca use “have” aqui.
+@preposicoes|In, on, at|Do maior para o menor: “in” para mês, ano e cidade; “on” para dia e superfície; “at” para hora e ponto exato.
+> I was born in May.|Nasci em maio.|Mês, ano, estação: in.
+> The meeting is on Monday.|A reunião é na segunda-feira.|Dia da semana e data: on.
+> The movie starts at eight.|O filme começa às oito.|Hora: at.
+> I live in Brazil.|Moro no Brasil.|Cidade, país: in.
+> The keys are on the table.|As chaves estão na mesa.|Em cima, encostado: on.
+> I'm at the airport.|Estou no aeroporto.|Ponto, local de atividade: at.
+> The cat is under the bed.|O gato está embaixo da cama.|
+> The bank is between the hotel and the park.|O banco fica entre o hotel e o parque.|
+> I'm waiting for my friend.|Estou esperando meu amigo.|Sempre “wait for”.
+> I came with my sister.|Vim com minha irmã.|
+> I'm from Brazil, but I live in Canada.|Sou do Brasil, mas moro no Canadá.|
+> It depends on the price.|Depende do preço.|“Depend on”, nunca “depend of”.
+> We walked to the hotel.|Fomos a pé até o hotel.|“To” indica destino.
+@perguntas|Perguntas|A ordem é: palavra de pergunta, auxiliar (do, does, did, can, is), pessoa e verbo. Sem o auxiliar, a pergunta soa errada.
+> What do you want?|O que você quer?|What: o que, qual.
+> Where does she live?|Onde ela mora?|Where: onde. O “s” sai do verbo e vai para “does”.
+> When did you arrive?|Quando você chegou?|When: quando. Com “did”, o verbo volta à forma básica.
+> Why are you sad?|Por que você está triste?|Why: por que.
+> Who is that man?|Quem é aquele homem?|Who: quem.
+> How do you go to work?|Como você vai para o trabalho?|How: como.
+> How much does it cost?|Quanto custa?|How much: preço e coisas que não se contam.
+> How many brothers do you have?|Quantos irmãos você tem?|How many: coisas que se contam.
+> How often do you travel?|Com que frequência você viaja?|
+> Which one do you prefer?|Qual você prefere?|Which: qual, entre poucas opções.
+> Whose bag is this?|De quem é esta bolsa?|
+> Are you hungry?|Está com fome?|Com o verbo “be”, basta inverter.
+@modais|Can, should, must|Estas palavrinhas vêm antes do verbo, não ganham “s” e não levam “to”.
+> I can swim.|Eu sei nadar.|Can: poder, saber fazer.
+> I can't find my phone.|Não consigo achar meu celular.|
+> Could you open the window?|Você poderia abrir a janela?|Could: pedido educado.
+> You should see a doctor.|Você deveria ir ao médico.|Should: conselho.
+> You must wear a seat belt.|É obrigatório usar cinto de segurança.|Must: obrigação.
+> I have to work tomorrow.|Tenho que trabalhar amanhã.|Have to: obrigação do dia a dia.
+> You don't have to come.|Você não precisa vir.|Não é proibição, é falta de obrigação.
+> You must not smoke here.|É proibido fumar aqui.|
+> It may rain later.|Pode ser que chova mais tarde.|May, might: possibilidade.
+> Would you like some tea?|Você gostaria de um chá?|Would like: oferecer ou pedir com educação.
+> I would travel more if I had time.|Eu viajaria mais se tivesse tempo.|Would dá o sentido de “-ria”.
+> I used to live in Rio.|Eu morava no Rio.|Used to: algo que era costume e acabou.
+@phrasal|Phrasal verbs|Uma palavrinha depois do verbo muda o sentido: “look” é olhar, “look for” é procurar. Aprenda o par inteiro.
+> I wake up at seven.|Acordo às sete.|wake up: acordar
+> She gets up early.|Ela se levanta cedo.|get up: levantar-se
+> Please turn on the light.|Acenda a luz, por favor.|turn on: ligar, acender
+> Turn off the television.|Desligue a televisão.|turn off: desligar
+> I'm looking for my keys.|Estou procurando minhas chaves.|look for: procurar
+> Can you pick me up at six?|Pode me buscar às seis?|pick up: buscar, pegar
+> Don't give up!|Não desista!|give up: desistir
+> Put on your jacket.|Vista sua jaqueta.|put on: vestir
+> Take off your shoes, please.|Tire os sapatos, por favor.|take off: tirar; também decolar
+> The plane takes off at nine.|O avião decola às nove.|
+> Fill out this form, please.|Preencha este formulário, por favor.|fill out: preencher
+> We ran out of milk.|Nosso leite acabou.|run out of: ficar sem
+> I need to find out the price.|Preciso descobrir o preço.|find out: descobrir
+> Come back soon!|Volte logo!|come back: voltar
+> Hurry up, we're late!|Anda logo, estamos atrasados!|hurry up: apressar-se
+> I grew up in a small town.|Cresci em uma cidade pequena.|grow up: crescer
+> They put off the meeting.|Eles adiaram a reunião.|put off: adiar
+> I get along with my boss.|Eu me dou bem com meu chefe.|get along with: dar-se bem com
+> Let's go out tonight.|Vamos sair hoje à noite.|go out: sair para se divertir
+> My car broke down.|Meu carro quebrou.|break down: quebrar, enguiçar
+@conectivos|Conectivos|Ligam as ideias e deixam sua fala menos picada.
+> I'm tired, but I'm happy.|Estou cansado, mas feliz.|but: mas
+> I stayed home because it was raining.|Fiquei em casa porque estava chovendo.|because: porque
+> It was late, so I took a taxi.|Era tarde, então peguei um táxi.|so: então, por isso
+> If it rains, we will stay home.|Se chover, vamos ficar em casa.|if: se. Depois de “if”, use o presente.
+> Do you want tea or coffee?|Quer chá ou café?|or: ou
+> First we eat, then we go.|Primeiro comemos, depois vamos.|then: depois
+> Although it was cold, we went out.|Embora estivesse frio, saímos.|although: embora
+> Call me when you arrive.|Me ligue quando chegar.|when: quando
+> I read while I wait.|Leio enquanto espero.|while: enquanto
+> I like the city. However, it is expensive.|Gosto da cidade. No entanto, é cara.|however: no entanto
+@frequencia|Sempre, nunca, já|Os advérbios de frequência ficam antes do verbo, mas depois do verbo “be”.
+> I always drink coffee.|Sempre tomo café.|
+> She usually works from home.|Ela geralmente trabalha de casa.|
+> We often eat out.|Comemos fora com frequência.|
+> I sometimes forget his name.|Às vezes esqueço o nome dele.|
+> He is never late.|Ele nunca se atrasa.|Com “be”, vem depois.
+> Have you ever been to London?|Você já esteve em Londres?|ever: alguma vez
+> I have already eaten.|Já comi.|already: já
+> I haven't finished yet.|Ainda não terminei.|yet: ainda (em negativas), já (em perguntas)
+> I still live here.|Ainda moro aqui.|still: ainda
+> I have lived here for two years.|Moro aqui há dois anos.|for: duração; since: desde quando

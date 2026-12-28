@@ -1,0 +1,214 @@
+# "@" abre um tema: id|português|inglês. Cada linha: inglês|português|nota. "*" marca as essenciais.
+@basico|Cumprimentos e educação|Greetings and manners
+*Hello.|Olá.|
+Good morning.|Bom dia.|Só até o meio-dia.
+Good afternoon.|Boa tarde.|
+Good evening.|Boa noite (ao chegar).|
+Good night.|Boa noite (ao ir embora ou dormir).|Não serve para cumprimentar quem chega.
+*Thank you.|Obrigado(a).|
+You're welcome.|De nada.|
+*I'm sorry.|Desculpe.|Para pedir desculpas ou lamentar algo.
+*Excuse me.|Com licença.|Para chamar alguém ou pedir passagem.
+No problem.|Sem problema.|
+*Yes, please.|Sim, por favor.|
+*No, thank you.|Não, obrigado(a).|
+See you later.|Até mais tarde.|
+Have a nice day!|Tenha um bom dia!|
+Goodbye.|Tchau.|No dia a dia, “bye” é mais comum.
+@entender|Quando você não entende|When you don't understand
+*I don't understand.|Não entendo.|
+*Could you speak more slowly, please?|Pode falar mais devagar, por favor?|
+*Could you repeat that, please?|Pode repetir, por favor?|
+I'm learning English.|Estou aprendendo inglês.|
+My English is not very good yet.|Meu inglês ainda não é muito bom.|
+What does this mean?|O que isto significa?|
+How do you say this in English?|Como se diz isto em inglês?|
+How do you spell that?|Como se soletra isso?|
+How do you pronounce this word?|Como se pronuncia esta palavra?|
+Could you write it down?|Pode escrever?|
+Do you speak Portuguese?|Você fala português?|
+Sorry, I didn't catch that.|Desculpe, não peguei o que você disse.|“Catch” é pegar: não consegui ouvir.
+@apresentar|Apresentar-se|Introducing yourself
+*My name is Ana.|Meu nome é Ana.|Troque pelo seu nome. Mais informal: “I'm Ana”.
+What's your name?|Qual é o seu nome?|
+Nice to meet you.|Prazer em conhecer você.|Só na primeira vez. Depois, use “nice to see you”.
+*I'm from Brazil.|Sou do Brasil.|
+Where are you from?|De onde você é?|
+I live in São Paulo.|Moro em São Paulo.|
+I'm thirty years old.|Tenho trinta anos.|Em inglês a idade usa o verbo ser: “I am”, nunca “I have”.
+What do you do?|O que você faz (trabalho)?|É a forma natural de perguntar a profissão.
+I'm an engineer.|Sou engenheiro(a).|A profissão sempre leva “a” ou “an”.
+I'm married.|Sou casado(a).|
+I have two children.|Tenho dois filhos.|
+This is my friend.|Este é meu amigo.|
+@conversa|Conversa rápida|Small talk
+*How are you?|Como vai?|
+I'm fine, thanks. And you?|Estou bem, obrigado(a). E você?|
+How was your weekend?|Como foi seu fim de semana?|
+What do you like to do?|O que você gosta de fazer?|
+I like music and movies.|Gosto de música e filmes.|
+Nice weather today, isn't it?|Tempo bom hoje, não é?|Falar do tempo é o jeito clássico de puxar conversa.
+That sounds great!|Parece ótimo!|
+I agree with you.|Concordo com você.|O certo é “I agree”, sem “am”.
+I don't think so.|Acho que não.|
+Really?|Sério?|
+It depends.|Depende.|
+Can I take a picture?|Posso tirar uma foto?|
+Could you take a picture of us?|Pode tirar uma foto nossa?|
+Let's keep in touch.|Vamos manter contato.|
+Cheers!|Saúde! (brinde)|
+@numeros|Números|Numbers
+zero|zero|
+one|um|
+two|dois|
+three|três|
+four|quatro|
+five|cinco|
+six|seis|
+seven|sete|
+eight|oito|
+nine|nove|
+ten|dez|
+eleven|onze|
+twelve|doze|
+thirteen|treze|A força fica no fim: thir-TEEN.
+fourteen|quatorze|
+fifteen|quinze|
+twenty|vinte|
+thirty|trinta|A força fica no começo: THIR-ty.
+fifty|cinquenta|
+one hundred|cem|
+one thousand|mil|
+one million|um milhão|
+first|primeiro|
+second|segundo|
+third|terceiro|
+@compras|Compras e pagamento|Shopping and paying
+*How much is it?|Quanto custa?|
+*I'll take this one.|Vou levar este.|
+I'm just looking, thanks.|Só estou olhando, obrigado(a).|
+I'm looking for a jacket.|Estou procurando uma jaqueta.|
+Can I try it on?|Posso experimentar?|“Try on” é provar roupa.
+Do you have a bigger size?|Tem um tamanho maior?|
+Do you have a smaller size?|Tem um tamanho menor?|
+It's too expensive.|Está caro demais.|
+Do you have this in black?|Tem este em preto?|
+*Can I pay by card?|Posso pagar com cartão?|
+Can I pay in cash?|Posso pagar em dinheiro?|
+Can I have the receipt, please?|Pode me dar o recibo, por favor?|O “p” de “receipt” é mudo.
+I'd like to return this.|Gostaria de devolver isto.|
+Is it on sale?|Está em promoção?|“On sale” é em promoção; “for sale” é à venda.
+@comida|Restaurante e comida|Restaurant and food
+*A table for two, please.|Mesa para dois, por favor.|
+Can I see the menu, please?|Posso ver o cardápio, por favor?|
+What do you recommend?|O que você recomenda?|
+*I'd like a coffee, please.|Eu queria um café, por favor.|“I'd like” é mais educado que “I want”.
+I'll have the chicken.|Vou querer o frango.|É assim que se pede em restaurante.
+I'm allergic to peanuts.|Tenho alergia a amendoim.|
+I'm a vegetarian.|Sou vegetariano(a).|
+Without onions, please.|Sem cebola, por favor.|
+A glass of water, please.|Um copo de água, por favor.|
+Can I have some more bread?|Pode me trazer mais pão?|
+It's delicious!|Está delicioso!|
+I'm full.|Estou satisfeito(a).|
+*Can I have the check, please?|A conta, por favor.|Na Inglaterra, a conta é “the bill”.
+Is the tip included?|A gorjeta está incluída?|Nos Estados Unidos, espera-se de 15 a 20%.
+To go, please.|Para viagem, por favor.|
+@transporte|Aeroporto e transporte|Airport and transport
+Where is the check-in counter?|Onde fica o balcão do check-in?|
+I'm here on vacation.|Estou aqui de férias.|
+I'm staying for ten days.|Vou ficar dez dias.|
+Where can I get my luggage?|Onde pego minha bagagem?|
+My flight was canceled.|Meu voo foi cancelado.|
+*To this address, please.|Para este endereço, por favor.|
+How long does it take?|Quanto tempo leva?|
+*Where is the subway station?|Onde fica a estação de metrô?|Em Londres, o metrô é “the tube”.
+A round-trip ticket, please.|Uma passagem de ida e volta, por favor.|
+Does this train go to the airport?|Este trem vai para o aeroporto?|
+What time does it leave?|A que horas sai?|
+Which platform?|Qual plataforma?|
+I missed my bus.|Perdi meu ônibus.|“Miss” é perder o transporte; “lose” é perder um objeto.
+Can you stop here, please?|Pode parar aqui, por favor?|
+@direcoes|Pedir direções|Asking for directions
+*Where is the bathroom?|Onde fica o banheiro?|Nos Estados Unidos também se diz “restroom”.
+How do I get to the museum?|Como chego ao museu?|
+Is it far from here?|É longe daqui?|
+I'm lost.|Estou perdido(a).|
+Can you show me on the map?|Pode me mostrar no mapa?|
+Turn left.|Vire à esquerda.|
+Turn right.|Vire à direita.|
+Go straight ahead.|Siga em frente.|
+It's on the corner.|Fica na esquina.|
+It's next to the bank.|Fica ao lado do banco.|
+It's across from the park.|Fica em frente ao parque.|“Across from” é do outro lado da rua.
+Two blocks from here.|A duas quadras daqui.|
+@hotel|Hotel|Hotel
+*I have a reservation.|Tenho uma reserva.|
+I'd like to check in.|Quero fazer o check-in.|
+What time is checkout?|A que horas é o check-out?|
+Is breakfast included?|O café da manhã está incluído?|
+What's the Wi-Fi password?|Qual é a senha do Wi-Fi?|
+Can I leave my bags here?|Posso deixar minhas malas aqui?|
+The air conditioning doesn't work.|O ar-condicionado não funciona.|
+There's no hot water.|Não tem água quente.|
+Could I have another towel?|Pode me dar outra toalha?|
+Could you call me a taxi?|Pode me chamar um táxi?|
+@trabalho|Trabalho e estudo|Work and study
+I work in sales.|Trabalho com vendas.|
+I have a meeting at ten.|Tenho uma reunião às dez.|
+Could you send me an email?|Pode me mandar um e-mail?|
+Can you hear me?|Você me ouve?|Muito usado em chamadas de vídeo.
+You're on mute.|Seu microfone está desligado.|
+Can you share your screen?|Pode compartilhar sua tela?|
+Let me check and get back to you.|Deixe eu verificar e já te respondo.|
+What's the deadline?|Qual é o prazo?|
+I'm running late.|Estou atrasado(a).|
+Let's take a break.|Vamos fazer uma pausa.|
+I have a question.|Tenho uma pergunta.|
+I'll do my best.|Vou fazer o meu melhor.|“Do your best”, nunca “make”.
+Sorry for the delay.|Desculpe a demora.|
+Please find attached the report.|Segue anexo o relatório.|Frase pronta para e-mails.
+I look forward to hearing from you.|Aguardo seu retorno.|Fecha e-mails formais. O verbo vai com -ing.
+@telefone|Telefone e internet|Phone and internet
+Who's calling, please?|Quem fala, por favor?|
+This is Ana speaking.|Aqui é a Ana.|Ao telefone se diz “this is”, não “I am”.
+Can I speak to Mr. Smith?|Posso falar com o Sr. Smith?|
+Hold on, please.|Aguarde um momento, por favor.|
+Can I leave a message?|Posso deixar um recado?|
+I'll call you back.|Eu te ligo de volta.|
+You have the wrong number.|É engano.|
+The line is breaking up.|A ligação está falhando.|
+Can I charge my phone?|Posso carregar o celular?|
+I need a SIM card.|Preciso de um chip.|
+My phone is dead.|Meu celular ficou sem bateria.|
+@emergencia|Saúde e emergência|Health and emergency
+*Can you help me, please?|Pode me ajudar, por favor?|
+*Help!|Socorro!|
+I don't feel well.|Não estou me sentindo bem.|
+I have a headache.|Estou com dor de cabeça.|
+My stomach hurts.|Estou com dor de barriga.|
+I have a fever.|Estou com febre.|
+I need a doctor.|Preciso de um médico.|
+Where is the nearest pharmacy?|Onde fica a farmácia mais próxima?|
+I need this medicine.|Preciso deste remédio.|
+Call an ambulance!|Chame uma ambulância!|
+Call the police!|Chame a polícia!|
+I lost my passport.|Perdi meu passaporte.|
+My wallet was stolen.|Roubaram minha carteira.|
+Be careful!|Cuidado!|
+@ouvir|O que você vai ouvir|What you will hear
+How can I help you?|Como posso ajudar?|
+For here or to go?|Para comer aqui ou levar?|
+Are you ready to order?|Já querem pedir?|
+Anything else?|Mais alguma coisa?|
+Here you go.|Aqui está.|
+What's the purpose of your trip?|Qual é o motivo da viagem?|Pergunta comum na imigração.
+How long are you staying?|Quanto tempo vai ficar?|
+Can I see your passport, please?|Posso ver seu passaporte, por favor?|
+Cash or card?|Dinheiro ou cartão?|
+Do you need a bag?|Precisa de sacola?|
+Just a moment, please.|Só um momento, por favor.|
+We're closed.|Estamos fechados.|
+Watch your step.|Cuidado com o degrau.|
+Help yourself.|Sirva-se.|Não tem relação com autoajuda: é “fique à vontade”.
+Take care!|Se cuida!|
