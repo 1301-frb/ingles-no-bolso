@@ -74,9 +74,18 @@ twelve|12 · doze|
 thirteen|13 · treze|A força fica no fim: thir-TEEN.
 fourteen|14 · quatorze|
 fifteen|15 · quinze|
+sixteen|16 · dezesseis|
+seventeen|17 · dezessete|
+eighteen|18 · dezoito|
+nineteen|19 · dezenove|
 twenty|20 · vinte|
 thirty|30 · trinta|A força fica no começo: THIR-ty.
+forty|40 · quarenta|Sem “u”, diferente de “four”.
 fifty|50 · cinquenta|
+sixty|60 · sessenta|
+seventy|70 · setenta|
+eighty|80 · oitenta|
+ninety|90 · noventa|
 one hundred|100 · cem|
 one thousand|1.000 · mil|
 one million|1.000.000 · um milhão|
