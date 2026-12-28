@@ -15,11 +15,11 @@ send|mandar|sand|areia
 head|cabeça|had|teve
 @th|think ou sink|Ponha a ponta da língua entre os dentes e sopre. Sem isso, think vira sink (pia), tink ou fink.
 think|pensar|sink|pia
-three|três|tree|árvore
+three|3 · três|tree|árvore
 thank|agradecer|tank|tanque
 mouth|boca|mouse|rato
 thin|magro|tin|lata
-three|três|free|livre
+three|3 · três|free|livre
 @dh|they ou day|É a mesma posição do “th”, agora com voz, como um “d” com a língua entre os dentes.
 they|eles|day|dia
 then|então|den|toca, covil
@@ -78,10 +78,10 @@ low|baixo|law|lei
 boat|barco|bought|comprou
 coat|casaco|caught|pegou
 @acento|A força muda tudo|Em inglês, uma sílaba é forte e as outras quase somem. Por aqui, ela aparece em MAIÚSCULAS.
-thirteen|treze|thirty|trinta
-fourteen|quatorze|forty|quarenta
-fifteen|quinze|fifty|cinquenta
-sixteen|dezesseis|sixty|sessenta
+thirteen|13 · treze|thirty|30 · trinta
+fourteen|14 · quatorze|forty|40 · quarenta
+fifteen|15 · quinze|fifty|50 · cinquenta
+sixteen|16 · dezesseis|sixty|60 · sessenta
 @ed|Os três sons de -ed|O “-ed” do passado quase nunca é “éd”. Depois de som mudo é “t”, depois de som com voz é “d”, e só depois de t ou d vira “id”.
 - worked|trabalhou|Som de “t”: uma sílaba.
 - watched|assistiu|Som de “t”.

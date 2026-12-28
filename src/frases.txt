@@ -58,31 +58,31 @@ Could you take a picture of us?|Pode tirar uma foto nossa?|
 Let's keep in touch.|Vamos manter contato.|
 Cheers!|Saúde! (brinde)|
 @numeros|Números|Numbers
-zero|zero|
-one|um|
-two|dois|
-three|três|
-four|quatro|
-five|cinco|
-six|seis|
-seven|sete|
-eight|oito|
-nine|nove|
-ten|dez|
-eleven|onze|
-twelve|doze|
-thirteen|treze|A força fica no fim: thir-TEEN.
-fourteen|quatorze|
-fifteen|quinze|
-twenty|vinte|
-thirty|trinta|A força fica no começo: THIR-ty.
-fifty|cinquenta|
-one hundred|cem|
-one thousand|mil|
-one million|um milhão|
-first|primeiro|
-second|segundo|
-third|terceiro|
+zero|0 · zero|
+one|1 · um|
+two|2 · dois|
+three|3 · três|
+four|4 · quatro|
+five|5 · cinco|
+six|6 · seis|
+seven|7 · sete|
+eight|8 · oito|
+nine|9 · nove|
+ten|10 · dez|
+eleven|11 · onze|
+twelve|12 · doze|
+thirteen|13 · treze|A força fica no fim: thir-TEEN.
+fourteen|14 · quatorze|
+fifteen|15 · quinze|
+twenty|20 · vinte|
+thirty|30 · trinta|A força fica no começo: THIR-ty.
+fifty|50 · cinquenta|
+one hundred|100 · cem|
+one thousand|1.000 · mil|
+one million|1.000.000 · um milhão|
+first|1º · primeiro|
+second|2º · segundo|
+third|3º · terceiro|
 @compras|Compras e pagamento|Shopping and paying
 *How much is it?|Quanto custa?|
 *I'll take this one.|Vou levar este.|
