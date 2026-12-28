@@ -631,3 +631,4 @@ use=usar
 washing=de lavar
 wine=vinho
 wings=asas
+cakes=bolos

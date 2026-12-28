@@ -6,7 +6,7 @@ v eat|ate|eaten|eating|eats|breakfast at home|tomo,tomei,tomou,tomando,tomar,tom
 v drink|drank|drunk|drinking|drinks|green tea|bebo,bebi,bebeu,bebendo,beber,bebe|chá verde
 v go|went|gone|going|goes|to the beach|vou,fui,foi,indo,ir,vai|à praia
 v do|did|done|doing|does|my homework|faço,fiz,fez,fazendo,fazer,faz|minha lição de casa
-v make|made|made|making|makes|a cake|faço,fiz,fez,fazendo,fazer,faz|um bolo
+v make|made|made|making|makes|cakes|faço,fiz,fez,fazendo,fazer,faz|bolos
 v buy|bought|bought|buying|buys|bread|compro,comprei,comprou,comprando,comprar,compra|pão
 v pay|paid|paid|paying|pays|the bill|pago,paguei,pagou,pagando,pagar,paga|a conta
 v take|took|taken|taking|takes|the bus|pego,peguei,pegou,pegando,pegar,pega|o ônibus
